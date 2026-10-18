@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html class="h-100" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,shrink-to-fit=no"
+    />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png" />
+    <meta name="author" content="Breaktime" />
+    <meta name="HandheldFriendly" content="true" />
+    <title>Breaktime Blog: Guides to Scrolling Less</title>
+    <meta name="description" content="Practical, research-backed guides to cutting mindless scrolling on iPhone and Android, from the team behind the Breaktime app blocker." />
+    <link rel="canonical" href="https://www.breaktimeapp.io/blog/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Breaktime" />
+    <meta property="og:title" content="Breaktime Blog: Guides to Scrolling Less" />
+    <meta property="og:description" content="Practical, research-backed guides to cutting mindless scrolling on iPhone and Android, from the team behind the Breaktime app blocker." />
+    <meta property="og:url" content="https://www.breaktimeapp.io/blog/" />
+    <meta property="og:image" content="https://www.breaktimeapp.io/img/og-banner.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Breaktime Blog: Guides to Scrolling Less" />
+    <meta name="twitter:description" content="Practical, research-backed guides to cutting mindless scrolling on iPhone and Android, from the team behind the Breaktime app blocker." />
+    <meta name="twitter:image" content="https://www.breaktimeapp.io/img/og-banner.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "name": "Breaktime Blog",
+            "url": "https://www.breaktimeapp.io/blog/",
+            "publisher": { "@type": "Organization", "name": "Breaktime", "url": "https://www.breaktimeapp.io/" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.breaktimeapp.io/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.breaktimeapp.io/blog/" }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <link rel="stylesheet" href="/css/theme.css" />
+    <style>
+      /* Inter font faces */
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: local(""), url("/fonts/inter-v12-latin-300.woff2") format("woff2"),
+          url("/fonts/inter-v12-latin-300.woff") format("woff");
+      }
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local(""), url("/fonts/inter-v12-latin-regular.woff2") format("woff2"),
+          url("/fonts/inter-v12-latin-regular.woff") format("woff");
+      }
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: local(""), url("/fonts/inter-v12-latin-500.woff2") format("woff2"),
+          url("/fonts/inter-v12-latin-500.woff") format("woff");
+      }
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local(""), url("/fonts/inter-v12-latin-700.woff2") format("woff2"),
+          url("/fonts/inter-v12-latin-700.woff") format("woff");
+      }
+
+      /* Mobile responsive adjustments */
+      @media (max-width: 768px) {
+        .py-vh-5 {
+          padding-top: 1vh;
+          padding-bottom: 1vh;
+        }
+        .nav-link {
+          font-size: 0.72rem !important;
+          margin-right: 0.4rem !important;
+        }
+        .article-title {
+          font-size: 2.1rem !important;
+        }
+      }
+
+      /* Navbar navigation horizontal alignment */
+      .navbar-nav.d-flex.flex-row {
+        flex-direction: row !important;
+        align-items: center !important;
+      }
+      .navbar-brand {
+        display: flex !important;
+        align-items: center !important;
+      }
+      .nav-link {
+        padding-top: 0.275rem !important;
+        padding-bottom: 0.275rem !important;
+      }
+
+      /* Article typography */
+      .article-title {
+        font-size: 3rem;
+        line-height: 1.15;
+      }
+      .article-body {
+        font-size: 1.15rem;
+        line-height: 1.7;
+      }
+      .article-body h2 {
+        font-weight: 700;
+        font-size: 1.75rem;
+        margin-top: 2.75rem;
+        margin-bottom: 1rem;
+      }
+      .article-body h3 {
+        font-weight: 700;
+        font-size: 1.3rem;
+        margin-top: 2rem;
+        margin-bottom: 0.75rem;
+      }
+      .article-body p,
+      .article-body ul,
+      .article-body ol {
+        margin-bottom: 1.25rem;
+      }
+      .article-body li {
+        margin-bottom: 0.4rem;
+      }
+      .article-body a {
+        color: #202020;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      .article-body table {
+        width: 100%;
+        margin-bottom: 1.5rem;
+        font-size: 1rem;
+        border-collapse: collapse;
+      }
+      .article-body th,
+      .article-body td {
+        border-bottom: 1px solid #dee2e6;
+        padding: 0.6rem 0.5rem;
+        text-align: left;
+        vertical-align: top;
+      }
+      .article-body th {
+        font-weight: 700;
+      }
+      .table-scroll {
+        overflow-x: auto;
+      }
+      .article-body figure {
+        margin: 2rem 0;
+        text-align: center;
+      }
+      .article-body figure img {
+        max-width: 300px;
+        width: 100%;
+        height: auto;
+      }
+      .article-body figcaption {
+        font-size: 0.9rem;
+        color: #8a8a8e;
+        margin-top: 0.5rem;
+      }
+      .article-answer {
+        font-size: 1.25rem;
+        line-height: 1.6;
+      }
+      .article-cta .store-badge-apple {
+        height: 48px;
+        width: auto;
+      }
+      .article-cta .store-badge-google {
+        height: 46px;
+        width: auto;
+      }
+      .article-sources {
+        font-size: 0.95rem;
+      }
+      .article-sources li {
+        margin-bottom: 0.35rem;
+        overflow-wrap: anywhere;
+      }
+      .breadcrumb-trail a {
+        color: #8a8a8e;
+        text-decoration: none;
+      }
+
+      /* Layout without missing Bootstrap utilities */
+      .article-wrap {
+        max-width: 760px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .breadcrumb-trail {
+        margin-bottom: 1rem;
+      }
+      .article-title {
+        margin-bottom: 1rem;
+      }
+      .article-cta {
+        background: #f4f4f6;
+        margin: 3rem 0;
+      }
+      .article-cta h2 {
+        font-size: 1.6rem;
+        margin-bottom: 0.75rem;
+      }
+      .cta-badges {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+      }
+      .article-body img {
+        border-radius: 1rem;
+      }
+      /* Blog index cards */
+      .post-card {
+        display: block;
+        background: #f4f4f6;
+        border-radius: 2rem;
+        padding: 1.75rem;
+        margin-bottom: 1.25rem;
+        color: #202020;
+        text-decoration: none;
+      }
+      .post-card:hover,
+      .post-card:focus {
+        background: #ececef;
+        color: #202020;
+      }
+      .post-card h2 {
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+      }
+      .post-card p {
+        margin-bottom: 0.5rem;
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-dark mt-0">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 py-3">
+      <div class="container-fluid d-flex align-items-center justify-content-between">
+        <a class="navbar-brand" href="/" style="font-family: 'Inter', sans-serif">
+          <img src="/img/breaktimelogo.png" alt="Breaktime" style="height: 2.3rem" />
+        </a>
+        <div class="navbar-nav d-flex flex-row align-items-center">
+          <a class="nav-link text-dark me-3" href="/">Home</a>
+          <a class="nav-link text-dark me-3" href="https://breaktime.featurebase.app">Feature Request</a>
+          <a class="nav-link text-dark me-3" href="https://breaktime.featurebase.app">Bug Report</a>
+          <a class="nav-link text-dark" href="/contact/">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <div class="container py-vh-5">
+        <div class="row justify-content-center">
+          <div class="col-12 article-wrap">
+            <h1 class="display-1 fw-bold mb-5 text-center">Blog</h1>
+            <p class="lead text-center mb-5">Practical guides to scrolling less, built on research and on how Breaktime actually works.</p>
+            <a class="post-card" href="/blog/pushups-to-unlock-apps/">
+              <h2>Do Pushups to Unlock Apps on iPhone</h2>
+              <p>Our app Breaktime can make you do pushups before an app like Instagram opens on iPhone. How to set it up, how the camera counts, and the limits.</p>
+              <p class="small text-secondary mb-0"><time datetime="2026-10-14">14 October 2026</time> · 4 min read</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-white border-top border-secondary">
+      <div class="container d-flex justify-content-between align-items-center small py-vh-2" style="gap: 2rem;">
+        <div>&copy; 2026 Breaktime</div>
+        <div class="d-flex align-items-center" style="gap: 1rem;">
+          <div>
+            <a href="/blog/" class="text-dark text-decoration-none me-3">Blog</a>
+            <a href="/contact/" class="text-dark text-decoration-none me-3">Contact</a>
+            <a href="/faq/" class="text-dark text-decoration-none me-3">FAQ</a>
+            <a href="/privacy-policy/" class="text-dark text-decoration-none me-3">Privacy Policy</a>
+          </div>
+          <a href="https://apps.apple.com/app/id6746742596" target="_blank" rel="noopener">
+            <img src="/img/downloadlogo.png" alt="Download Breaktime" style="height: 2rem;" />
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a9d9d9923b940228536bb7b557fdd69"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
