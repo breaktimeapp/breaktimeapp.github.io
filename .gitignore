@@ -3,3 +3,7 @@
 
 # Claude Code
 .claude/
+
+# SEO agent state and task notes (local only; repo is public)
+seo/
+tasks/
