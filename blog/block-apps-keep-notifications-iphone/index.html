@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html class="h-100" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,shrink-to-fit=no"
+    />
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png" />
+    <meta name="author" content="Breaktime" />
+    <meta name="HandheldFriendly" content="true" />
+    <title>How to Block Apps on iPhone and Still Get Notifications</title>
+    <meta name="description" content="Screen Time stops notifications from blocked apps. Breaktime's Keep Notifications blocks apps with a Shortcut instead, so notifications still come through. Setup for iOS 27 and iOS 26." />
+    <link rel="canonical" href="https://getbreaktime.app/blog/block-apps-keep-notifications-iphone/" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Breaktime" />
+    <meta property="og:title" content="How to Block Apps on iPhone and Still Get Notifications" />
+    <meta property="og:description" content="Screen Time stops notifications from blocked apps. Breaktime's Keep Notifications blocks apps with a Shortcut instead, so notifications still come through. Setup for iOS 27 and iOS 26." />
+    <meta property="og:url" content="https://getbreaktime.app/blog/block-apps-keep-notifications-iphone/" />
+    <meta property="og:image" content="https://getbreaktime.app/img/og-banner.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="article:published_time" content="2026-12-16" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to Block Apps on iPhone and Still Get Notifications" />
+    <meta name="twitter:description" content="Screen Time stops notifications from blocked apps. Breaktime's Keep Notifications blocks apps with a Shortcut instead, so notifications still come through. Setup for iOS 27 and iOS 26." />
+    <meta name="twitter:image" content="https://getbreaktime.app/img/og-banner.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BlogPosting",
+            "headline": "How to Block Apps on iPhone and Still Get Notifications",
+            "description": "Screen Time stops notifications from blocked apps. Breaktime's Keep Notifications blocks apps with a Shortcut instead, so notifications still come through. Setup for iOS 27 and iOS 26.",
+            "datePublished": "2026-12-16",
+            "dateModified": "2026-12-16",
+            "image": "https://getbreaktime.app/img/og-banner.png",
+            "mainEntityOfPage": "https://getbreaktime.app/blog/block-apps-keep-notifications-iphone/",
+            "author": { "@type": "Organization", "name": "Breaktime", "url": "https://getbreaktime.app/" },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Breaktime",
+              "logo": { "@type": "ImageObject", "url": "https://getbreaktime.app/img/breaktimelogo.png" }
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://getbreaktime.app/" },
+              { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://getbreaktime.app/blog/" },
+              { "@type": "ListItem", "position": 3, "name": "How to Block Apps on iPhone and Still Get Notifications", "item": "https://getbreaktime.app/blog/block-apps-keep-notifications-iphone/" }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <link rel="stylesheet" href="/css/theme.css" />
+    <style>
+      /* Inter font faces */
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 300;
+        font-display: swap;
+        src: local(""), url("/fonts/inter-v12-latin-300.woff2") format("woff2"),
+          url("/fonts/inter-v12-latin-300.woff") format("woff");
+      }
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: local(""), url("/fonts/inter-v12-latin-regular.woff2") format("woff2"),
+          url("/fonts/inter-v12-latin-regular.woff") format("woff");
+      }
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: local(""), url("/fonts/inter-v12-latin-500.woff2") format("woff2"),
+          url("/fonts/inter-v12-latin-500.woff") format("woff");
+      }
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: local(""), url("/fonts/inter-v12-latin-700.woff2") format("woff2"),
+          url("/fonts/inter-v12-latin-700.woff") format("woff");
+      }
+
+      /* Mobile responsive adjustments */
+      @media (max-width: 768px) {
+        .py-vh-5 {
+          padding-top: 1vh;
+          padding-bottom: 1vh;
+        }
+        .nav-link {
+          font-size: 0.72rem !important;
+          margin-right: 0.4rem !important;
+        }
+        .article-title {
+          font-size: 1.75rem !important;
+        }
+        .article-body figure img {
+          max-height: 60vh;
+        }
+      }
+
+      /* Navbar navigation horizontal alignment */
+      .navbar-nav.d-flex.flex-row {
+        flex-direction: row !important;
+        align-items: center !important;
+      }
+      .navbar-brand {
+        display: flex !important;
+        align-items: center !important;
+      }
+      .nav-link {
+        padding-top: 0.275rem !important;
+        padding-bottom: 0.275rem !important;
+      }
+
+      /* Article typography */
+      .article-title {
+        font-size: 2.5rem;
+        line-height: 1.15;
+      }
+      .article-body {
+        font-size: 1.15rem;
+        line-height: 1.7;
+      }
+      .article-body h2 {
+        font-weight: 700;
+        font-size: 1.75rem;
+        margin-top: 2.75rem;
+        margin-bottom: 1rem;
+      }
+      .article-body h3 {
+        font-weight: 700;
+        font-size: 1.3rem;
+        margin-top: 2rem;
+        margin-bottom: 0.75rem;
+      }
+      .article-body p,
+      .article-body ul,
+      .article-body ol {
+        margin-bottom: 1.25rem;
+      }
+      .article-body li {
+        margin-bottom: 0.4rem;
+      }
+      .article-body a {
+        color: #202020;
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-decoration-color: rgba(32, 32, 32, 0.35);
+        text-underline-offset: 3px;
+      }
+      .article-body a:hover,
+      .article-body a:focus {
+        text-decoration-color: #202020;
+      }
+      .article-body table {
+        width: 100%;
+        margin-bottom: 1.5rem;
+        font-size: 1rem;
+        border-collapse: collapse;
+      }
+      .article-body th,
+      .article-body td {
+        border-bottom: 1px solid #dee2e6;
+        padding: 0.6rem 0.5rem;
+        text-align: left;
+        vertical-align: top;
+      }
+      .article-body th {
+        font-weight: 700;
+      }
+      .table-scroll {
+        overflow-x: auto;
+      }
+      .article-body figure {
+        margin: 2rem 0;
+        text-align: center;
+      }
+      .article-body figure img {
+        max-width: min(300px, 100%);
+        width: auto;
+        height: auto;
+      }
+      .article-body figcaption {
+        font-size: 0.9rem;
+        color: #8a8a8e;
+        margin-top: 0.5rem;
+      }
+      .quick-answer {
+        background: #f4f4f6;
+        border-radius: 1.25rem;
+        padding: 1.25rem 1.5rem;
+        margin-bottom: 2.25rem;
+      }
+      .quick-answer-label {
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #5f5f63;
+        margin-bottom: 0.5rem !important;
+      }
+      .quick-answer > :last-child {
+        margin-bottom: 0;
+      }
+      .tip {
+        border-left: 4px solid #202020;
+        background: #f9f9fb;
+        border-radius: 0.75rem;
+        padding: 1rem 1.25rem;
+        margin: 1.75rem 0;
+      }
+      .tip > :last-child {
+        margin-bottom: 0;
+      }
+      .need {
+        border: 1px solid #dee2e6;
+        border-radius: 0.75rem;
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+      }
+      .article-cta .store-badge-apple {
+        height: 48px;
+        width: auto;
+      }
+      .article-cta .store-badge-google {
+        height: 46px;
+        width: auto;
+      }
+      .article-sources {
+        font-size: 0.95rem;
+      }
+      .article-sources summary {
+        cursor: pointer;
+        font-weight: 700;
+        font-size: 1.05rem;
+        margin-bottom: 0.75rem;
+      }
+      .article-sources li {
+        margin-bottom: 0.35rem;
+        overflow-wrap: anywhere;
+      }
+      .breadcrumb-trail a {
+        color: #8a8a8e;
+        text-decoration: none;
+      }
+
+      /* Layout without missing Bootstrap utilities */
+      .article-wrap {
+        max-width: 760px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .breadcrumb-trail {
+        margin-bottom: 1rem;
+      }
+      .article-title {
+        margin-bottom: 1rem;
+      }
+      .article-cta {
+        background: #f4f4f6;
+        margin: 3rem 0;
+      }
+      .article-cta h2 {
+        font-size: 1.6rem;
+        margin-bottom: 0.75rem;
+      }
+      .cta-badges {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+      }
+      .article-body img {
+        border-radius: 1rem;
+      }
+      .video-figure video {
+        width: min(340px, 100%);
+        height: auto;
+        border-radius: 1.25rem;
+        background: #ececef;
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-dark mt-0">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 py-3">
+      <div class="container-fluid d-flex align-items-center justify-content-between">
+        <a class="navbar-brand" href="/" style="font-family: 'Inter', sans-serif">
+          <img src="/img/breaktimelogo.png" alt="Breaktime" style="height: 2.3rem" />
+        </a>
+        <div class="navbar-nav d-flex flex-row align-items-center">
+          <a class="nav-link text-dark me-3" href="/">Home</a>
+          <a class="nav-link text-dark me-3" href="https://breaktime.featurebase.app">Feature Request</a>
+          <a class="nav-link text-dark me-3" href="https://breaktime.featurebase.app">Bug Report</a>
+          <a class="nav-link text-dark" href="/contact/">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <article class="container py-vh-5">
+        <div class="row justify-content-center">
+          <div class="col-12 article-wrap">
+            <p class="small breadcrumb-trail">
+              <a href="/">Home</a> / <a href="/blog/">Blog</a>
+            </p>
+            <h1 class="fw-bold article-title">How to Block Apps on iPhone and Still Get Notifications</h1>
+            <p class="small text-secondary mb-5">
+              By the Breaktime team · <time datetime="2026-12-16">16 December 2026</time> · 5 min read
+            </p>
+
+            <div class="article-body">
+              <div class="quick-answer">
+                <p class="quick-answer-label">Quick answer</p>
+                <p>When Screen Time blocks an app on iPhone, you do not get notifications from that app. Our app <a href="/">Breaktime</a> has a setting called Keep Notifications that blocks apps in a different way, so their notifications still come through.</p>
+                <ul>
+                  <li>Keep Notifications uses an Apple Shortcuts automation instead of Screen Time to block the apps that you choose.</li>
+                  <li>When you open one of these apps, Breaktime opens and you must take a break before you can use the app.</li>
+                  <li>The setup takes approximately two minutes, and the steps are different on iOS 27 and on iOS 26 or earlier.</li>
+                </ul>
+              </div>
+
+              <h2>Why blocked apps stop sending notifications</h2>
+              <p>Most app blockers on iPhone, Breaktime included, use Apple's Screen Time system to block apps. When Screen Time blocks an app, that app also stops showing you notifications, so you can miss a message from a friend on Instagram until you unblock it.</p>
+              <p>Apple does not give app blockers a setting to block an app but keep its notifications. Developers who build blockers ask about this on <a href="https://developer.apple.com/forums/thread/818841">Apple's developer forums</a>, and other blockers such as <a href="https://intercom.help/roots/en/articles/12839837-can-i-receive-notifications-from-a-blocked-app-without-being-able-to-open-it">Roots</a> tell their users that it is not possible with Screen Time.</p>
+
+              <h2>How Keep Notifications works</h2>
+              <p>Keep Notifications removes the Screen Time block from the apps that you choose, and a Shortcuts automation blocks them instead. When you open one of these apps, the automation opens Breaktime, which shows you the same break screen that the block screen gives you. Because Screen Time no longer blocks the app, its notifications come through as usual.</p>
+              <ul>
+                <li><strong>A safety net:</strong> if you use one of these apps for one minute and the Shortcut does not run, Breaktime blocks the app with Screen Time again and shows it as Not Working.</li>
+                <li><strong>Up to 10 apps:</strong> you can keep notifications for up to 10 blocked apps at a time.</li>
+                <li><strong>Apps on their own:</strong> if an app is blocked only as part of a category, such as Social, add it on its own to keep its notifications.</li>
+              </ul>
+
+              <figure class="video-figure">
+                <video controls playsinline preload="metadata" poster="/img/blog/keep-notifications-setup-poster.jpg" width="1080" height="1920">
+                  <source src="/video/keep-notifications-setup.mp4" type="video/mp4" />
+                </video>
+                <figcaption>The full setup on iOS 27 first, then on iOS 26 and earlier.</figcaption>
+              </figure>
+
+              <h2>Set up Keep Notifications on iOS 27</h2>
+              <p class="need"><strong>What you need:</strong> an iPhone with iOS 27 or later, Breaktime, and the apps that you want to block, already added in Breaktime.</p>
+              <p>In iOS 27, Apple moved automations into the Shortcuts library, so you make a new shortcut and add an automation to it.</p>
+              <ol>
+                <li>In Breaktime, go to Profile, tap the gear icon, then tap Keep Notifications.</li>
+                <li>Tap Open Shortcuts.</li>
+                <li>Tap + to make a new shortcut, then tap Edit.</li>
+                <li>Tap the search bar, tap Automation, type "app" and tap App.</li>
+                <li>Tap the blue App box and select an app that you block in Breaktime. To add one more app, tap + next to it.</li>
+                <li>Make sure that the automation says "is Opened".</li>
+                <li>In the bottom search bar, type "Check Blocked App" and tap the Breaktime action.</li>
+                <li>Tap the App field, tap Select Variable, then tap the blue "App" box.</li>
+                <li>Tap back to save the shortcut.</li>
+                <li>Open the app that you blocked. When Breaktime asks "Which app did you just open?", tap that app.</li>
+              </ol>
+              <div class="tip"><p><strong>Tip:</strong> In step 8, the empty App field and the selected App variable look almost the same. The field is set when it shows a small blue box with an icon next to the word App.</p></div>
+
+              <h2>Set up Keep Notifications on iOS 26 and earlier</h2>
+              <p class="need"><strong>What you need:</strong> an iPhone with iOS 26 or earlier, Breaktime, and the apps that you want to block, already added in Breaktime.</p>
+              <p>On these versions, automations have their own tab in the Shortcuts app.</p>
+              <ol>
+                <li>In Breaktime, go to Profile, tap the gear icon, then tap Keep Notifications.</li>
+                <li>Tap Open Shortcuts.</li>
+                <li>Tap Automation, then tap New Automation or +.</li>
+                <li>Scroll down and tap App.</li>
+                <li>Tap Choose, select the apps that you block in Breaktime, then tap the tick. On iOS 18, tap Done.</li>
+                <li>Make sure that Is Opened is selected, tap Run Immediately, then tap Next.</li>
+                <li>Tap Create New Shortcut. On some versions, this is called New Blank Automation.</li>
+                <li>In the bottom search bar, type "Check Blocked App" and tap the Breaktime action.</li>
+                <li>Tap the App field, tap Select Variable, then tap Shortcut Input.</li>
+                <li>Tap the tick to save. On iOS 18, tap Done.</li>
+                <li>Open the app that you blocked. When Breaktime asks "Which app did you just open?", tap that app.</li>
+              </ol>
+              <div class="tip"><p><strong>Tip:</strong> After step 9, Shortcuts adds a "Receive" line at the top of the automation. This is normal, so do not change it.</p></div>
+
+              <h2>Make sure that it works</h2>
+              <p>Go to the home screen and open the app that you blocked. Breaktime opens and asks you to start a break, and the app shows On in Keep Notifications. If the app shows Not Working, open your shortcut in Shortcuts, make sure that the app is in the automation, then open the app again.</p>
+
+              <h2>Add or remove apps later</h2>
+              <ul>
+                <li><strong>To add an app:</strong> open your shortcut with Check Blocked App, add the app to its automation, then open the app once.</li>
+                <li><strong>To turn off one app:</strong> in Keep Notifications, tap the app and turn it off. Screen Time then blocks it again.</li>
+                <li><strong>To stop completely:</strong> tap Stop Using Keep Notifications, then delete your shortcut with Check Blocked App.</li>
+              </ul>
+              <p>Get Breaktime for iPhone on the <a href="https://apps.apple.com/app/id6746742596">App Store</a>.</p>
+
+              <h2>Common questions</h2>
+              <h3>Can I use a Focus instead?</h3>
+              <p>A Focus can silence notifications from apps, but it does not block apps. Keep Notifications does the opposite: it blocks the app and lets its notifications through.</p>
+              <h3>What happens if I delete the shortcut?</h3>
+              <p>The app is not blocked by the shortcut any more. After one minute of use, Breaktime blocks it with Screen Time again and shows it as Not Working, so the app does not stay open without a break.</p>
+              <h3>Can I turn it on during Strict Mode?</h3>
+              <p>No. You can turn on an app in Keep Notifications only when Strict Mode is off, but you can always stop using Keep Notifications.</p>
+              <h3>Does the shortcut show a banner each time it runs?</h3>
+              <p>On iOS 26 and earlier, set the automation to Run Immediately and keep Notify When Run off. Then the shortcut runs without a banner.</p>
+            </div>
+
+            <div class="rounded-5 py-5 px-4 text-center article-cta">
+              <h2 class="fw-bold">Block the scroll and keep the messages</h2>
+              <p class="lead mb-4">Breaktime is free to download on iPhone.</p>
+              <div class="cta-badges">
+                <a href="https://apps.apple.com/app/id6746742596" target="_blank" rel="noopener">
+                  <img src="/img/downloadlogo.png" alt="Download Breaktime on the App Store" class="store-badge-apple" />
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime" target="_blank" rel="noopener">
+                  <img src="/img/google-play-badge.png" alt="Get Breaktime on Google Play" class="store-badge-google" />
+                </a>
+              </div>
+            </div>
+
+            <details class="article-sources mt-5">
+              <summary>Sources (5)</summary>
+              <ol>
+                <li>Apple Developer Forums, <a href="https://developer.apple.com/forums/thread/818841">Can Screen Time API block an app without blocking its notifications?</a>, accessed 16 December 2026.</li>
+                <li>Roots, <a href="https://intercom.help/roots/en/articles/12839837-can-i-receive-notifications-from-a-blocked-app-without-being-able-to-open-it">Can I receive notifications from a blocked app without being able to open it?</a>, accessed 16 December 2026.</li>
+                <li>Apple Support, <a href="https://support.apple.com/guide/shortcuts/apde31e9638b/ios">Create a new personal automation in Shortcuts on iPhone</a>, accessed 16 December 2026.</li>
+                <li>MacStories, <a href="https://www.macstories.net/stories/ios-and-ipados-27-review/13/">iOS and iPadOS 27 review: Shortcuts</a>, accessed 16 December 2026.</li>
+                <li>Breaktime, the Keep Notifications screen in the iPhone app, recorded on iOS 27.2 and in the iOS 26.5 simulator on 16 December 2026.</li>
+              </ol>
+            </details>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="bg-white border-top border-secondary">
+      <div class="container d-flex justify-content-between align-items-center small py-vh-2" style="gap: 2rem;">
+        <div>&copy; 2026 Breaktime</div>
+        <div class="d-flex align-items-center" style="gap: 1rem;">
+          <div>
+            <a href="/blog/" class="text-dark text-decoration-none me-3">Blog</a>
+            <a href="/contact/" class="text-dark text-decoration-none me-3">Contact</a>
+            <a href="/faq/" class="text-dark text-decoration-none me-3">FAQ</a>
+            <a href="/privacy-policy/" class="text-dark text-decoration-none me-3">Privacy Policy</a>
+          </div>
+          <a href="https://apps.apple.com/app/id6746742596" target="_blank" rel="noopener">
+            <img src="/img/downloadlogo.png" alt="Download Breaktime" style="height: 2rem;" />
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a9d9d9923b940228536bb7b557fdd69"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
