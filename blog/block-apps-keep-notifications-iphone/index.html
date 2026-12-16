@@ -277,6 +277,9 @@
         background: #f4f4f6;
         margin: 3rem 0;
       }
+      .article-cta img {
+        border-radius: 0;
+      }
       .article-cta h2 {
         font-size: 1.6rem;
         margin-bottom: 0.75rem;
@@ -291,9 +294,13 @@
       .article-body img {
         border-radius: 1rem;
       }
-      .video-figure video {
+      .video-figure iframe {
+        display: block;
+        margin: 0 auto;
         width: min(340px, 100%);
+        aspect-ratio: 9 / 16;
         height: auto;
+        border: 0;
         border-radius: 1.25rem;
         background: #ececef;
       }
@@ -347,11 +354,21 @@
               <p>Keep Notifications is a Breaktime feature that blocks apps with a Shortcuts automation instead of Apple Screen Time. When you open one of these apps, the automation opens Breaktime and shows a block screen, which stops you from getting into the app but still lets its notifications come through as usual. This way, you can still get important notifications while you block distracting apps.</p>
 
               <figure class="video-figure">
-                <video controls playsinline preload="metadata" poster="/img/blog/keep-notifications-setup-poster.jpg" width="1080" height="1920">
-                  <source src="/video/keep-notifications-setup.mp4" type="video/mp4" />
-                </video>
-                <figcaption>The Screen Time block screen, then Keep Notifications, then the full setup on iOS 27 and on iOS 26 and earlier.</figcaption>
+                <iframe src="https://www.youtube.com/embed/HdLvzQ4Porw?rel=0" title="How to Block Apps on iPhone and Still Get Notifications" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <figcaption>The Screen Time block screen, then Keep Notifications, then the full setup on iOS 27 and on iOS 26 and earlier. <a href="https://youtu.be/HdLvzQ4Porw">Watch on YouTube</a>.</figcaption>
               </figure>
+
+              <div class="rounded-5 py-5 px-4 text-center article-cta">
+                <p class="lead mb-4">Breaktime is free to download on iPhone.</p>
+                <div class="cta-badges">
+                  <a href="https://apps.apple.com/app/id6746742596" target="_blank" rel="noopener">
+                    <img src="/img/downloadlogo.png" alt="Download Breaktime on the App Store" class="store-badge-apple" />
+                  </a>
+                  <a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime" target="_blank" rel="noopener">
+                    <img src="/img/google-play-badge.png" alt="Get Breaktime on Google Play" class="store-badge-google" />
+                  </a>
+                </div>
+              </div>
 
               <h2>Set up Keep Notifications on iOS 27</h2>
               <p class="need"><strong>What you need:</strong> an iPhone with iOS 27 or later, Breaktime, and the apps that you want to block, already added in Breaktime.</p>
@@ -415,19 +432,6 @@
                 <li><strong>Up to 10 apps:</strong> you can keep notifications for up to 10 blocked apps at a time.</li>
                 <li><strong>Apps on their own:</strong> if an app is blocked only as part of a category, such as Social, add it on its own to keep its notifications.</li>
               </ul>
-            </div>
-
-            <div class="rounded-5 py-5 px-4 text-center article-cta">
-              <h2 class="fw-bold">Block the scroll and keep the messages</h2>
-              <p class="lead mb-4">Breaktime is free to download on iPhone.</p>
-              <div class="cta-badges">
-                <a href="https://apps.apple.com/app/id6746742596" target="_blank" rel="noopener">
-                  <img src="/img/downloadlogo.png" alt="Download Breaktime on the App Store" class="store-badge-apple" />
-                </a>
-                <a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime" target="_blank" rel="noopener">
-                  <img src="/img/google-play-badge.png" alt="Get Breaktime on Google Play" class="store-badge-google" />
-                </a>
-              </div>
             </div>
 
             <details class="article-sources mt-5">
