@@ -291,9 +291,13 @@
       .article-body img {
         border-radius: 1rem;
       }
-      .video-figure video {
+      .video-figure iframe {
+        display: block;
+        margin: 0 auto;
         width: min(340px, 100%);
+        aspect-ratio: 9 / 16;
         height: auto;
+        border: 0;
         border-radius: 1.25rem;
         background: #ececef;
       }
@@ -347,10 +351,8 @@
               <p>Keep Notifications is a Breaktime feature that blocks apps with a Shortcuts automation instead of Apple Screen Time. When you open one of these apps, the automation opens Breaktime and shows a block screen, which stops you from getting into the app but still lets its notifications come through as usual. This way, you can still get important notifications while you block distracting apps.</p>
 
               <figure class="video-figure">
-                <video controls playsinline preload="metadata" poster="/img/blog/keep-notifications-setup-poster.jpg" width="1080" height="1920">
-                  <source src="/video/keep-notifications-setup.mp4" type="video/mp4" />
-                </video>
-                <figcaption>The Screen Time block screen, then Keep Notifications, then the full setup on iOS 27 and on iOS 26 and earlier.</figcaption>
+                <iframe src="https://www.youtube.com/embed/HdLvzQ4Porw?rel=0" title="How to Block Apps on iPhone and Still Get Notifications" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <figcaption>The Screen Time block screen, then Keep Notifications, then the full setup on iOS 27 and on iOS 26 and earlier. <a href="https://youtu.be/HdLvzQ4Porw">Watch on YouTube</a>.</figcaption>
               </figure>
 
               <h2>Set up Keep Notifications on iOS 27</h2>
