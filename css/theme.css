@@ -631,3 +631,41 @@ body[data-aos-duration="800"] [data-aos] {
     transform: translate3d(100px, 0, 0) scale(0.6);
   }
 } */
+
+/* Top nav: keep items on one line. On narrow screens js/nav.js hides the
+   lower-priority links one by one until the rest fit, and Download is never hidden. */
+.navbar .navbar-brand {
+  flex-shrink: 0;
+}
+.navbar .navbar-nav {
+  flex-wrap: nowrap !important;
+  min-width: 0;
+}
+.navbar .nav-link {
+  white-space: nowrap;
+}
+.navbar .nav-link.nav-hidden {
+  display: none !important;
+}
+.navbar .nav-link.nav-download {
+  background-color: #000000;
+  color: #ffffff !important;
+  border-radius: 999px;
+  padding-left: 0.9rem !important;
+  padding-right: 0.9rem !important;
+  font-weight: 600;
+}
+.navbar .nav-link.nav-download:hover,
+.navbar .nav-link.nav-download:focus {
+  background-color: #333333;
+}
+@media (max-width: 768px) {
+  .navbar .nav-link.nav-download {
+    padding-left: 0.7rem !important;
+    padding-right: 0.7rem !important;
+  }
+}
+
+#download {
+  scroll-margin-top: 1.5rem;
+}
