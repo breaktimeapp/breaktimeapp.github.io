@@ -324,3 +324,13 @@ h1{font-weight:700;word-spacing:.03em}
 h2{font-weight:680}
 h3{font-weight:650}
 :is(.directory,.links) h2{font-weight:590}
+
+/* phones: the group of phones comes first, as on the old site */
+@media(max-width:760px){
+ .hero{gap:18px;padding:6px 0 30px;align-items:center;text-align:center}
+ .phones{order:-1;margin-inline:calc(50% - 50vw)}
+ .hero h1{white-space:normal;margin-left:0}
+ .hero h1 br{display:none}
+ .intro p{margin:16px auto 20px;text-wrap:balance}
+ .hero .badges{justify-content:center}
+}
