@@ -1,447 +1,61 @@
-<!DOCTYPE html>
-<html class="h-100" lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="canonical" href="https://getbreaktime.app/beta/" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
-    />
-    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png" />
-    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png" />
-    <meta name="author" content="Breaktime" />
-    <meta name="HandheldFriendly" content="true" />
-    <meta
-      name="description"
-      content="How to join the Breaktime Android beta: sign in to Google Play with your invited account, become a tester, then install Breaktime and start testing."
-    />
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breaktime Beta - Breaktime</title>
+<meta name="description" content="How to join the Breaktime Android beta: sign in to Google Play with your invited account, become a tester, then install Breaktime and start testing.">
+<link rel="canonical" href="https://getbreaktime.app/beta/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Breaktime">
+<meta property="og:title" content="Breaktime Beta - Breaktime">
+<meta property="og:description" content="How to join the Breaktime Android beta: sign in to Google Play with your invited account, become a tester, then install Breaktime and start testing.">
+<meta property="og:url" content="https://getbreaktime.app/beta/">
+<meta property="og:image" content="https://getbreaktime.app/img/og-banner.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Breaktime. Pause before you scroll.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Breaktime Beta - Breaktime">
+<meta name="twitter:description" content="How to join the Breaktime Android beta: sign in to Google Play with your invited account, become a tester, then install Breaktime and start testing.">
+<meta name="twitter:image" content="https://getbreaktime.app/img/og-banner.png">
+<link rel="icon" href="/img/favicon.png">
+<link rel="icon" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script defer src="/main.js"></script>
 
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Breaktime" />
-    <meta property="og:title" content="Join the Breaktime Android Beta" />
-    <meta property="og:description" content="How to join the Breaktime Android beta: sign in to Google Play with your invited account, become a tester, then install Breaktime and start testing." />
-    <meta property="og:url" content="https://getbreaktime.app/beta/" />
-    <meta property="og:image" content="https://getbreaktime.app/img/og-banner.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <title>Breaktime Beta - Breaktime</title>
-    <link rel="stylesheet" href="../css/theme.css" />
-
-    <style>
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 300;
-        font-display: swap;
-        src: local(""),
-          url("../fonts/inter-v12-latin-300.woff2") format("woff2"),
-          url("../fonts/inter-v12-latin-300.woff") format("woff");
-      }
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 400;
-        font-display: swap;
-        src: local(""),
-          url("../fonts/inter-v12-latin-regular.woff2") format("woff2"),
-          url("../fonts/inter-v12-latin-regular.woff") format("woff");
-      }
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 500;
-        font-display: swap;
-        src: local(""),
-          url("../fonts/inter-v12-latin-500.woff2") format("woff2"),
-          url("../fonts/inter-v12-latin-500.woff") format("woff");
-      }
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 700;
-        font-display: swap;
-        src: local(""),
-          url("../fonts/inter-v12-latin-700.woff2") format("woff2"),
-          url("../fonts/inter-v12-latin-700.woff") format("woff");
-      }
-
-      @media (max-width: 768px) {
-        .navbar-brand span {
-          font-size: 1.2rem !important;
-        }
-        .nav-link {
-          font-size: 0.72rem !important;
-          margin-right: 0.4rem !important;
-        }
-      }
-
-      .navbar-nav.d-flex.flex-row {
-        flex-direction: row !important;
-        align-items: center !important;
-      }
-
-      .navbar-brand {
-        display: flex !important;
-        align-items: center !important;
-      }
-
-      .nav-link {
-        padding-top: 0.275rem !important;
-        padding-bottom: 0.275rem !important;
-      }
-
-      .beta-content {
-        max-width: 680px;
-        margin: 0 auto;
-        padding: 2.5rem 20px 3.5rem;
-      }
-
-      .beta-hero {
-        text-align: center;
-        margin-bottom: 2.5rem;
-      }
-
-      .beta-hero h1 {
-        font-size: clamp(2rem, 4vw, 2.75rem);
-        font-weight: 550;
-        letter-spacing: -0.01em;
-        margin-bottom: 0.75rem;
-      }
-
-      .beta-hero .subtitle {
-        color: #5f6067;
-        font-size: 1.05rem;
-        max-width: 520px;
-        margin: 0 auto;
-        line-height: 1.65;
-      }
-
-      .premium-card {
-        background: linear-gradient(135deg, #f8f8fa 0%, #f0f0f4 100%);
-        border: 1px solid #e4e4e9;
-        border-radius: 14px;
-        padding: 1.75rem 2rem;
-        margin-bottom: 2.5rem;
-        position: relative;
-        overflow: hidden;
-      }
-
-      .premium-card::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        height: 3px;
-        background: linear-gradient(90deg, #111 0%, #444 100%);
-        border-radius: 14px 14px 0 0;
-      }
-
-      .premium-label {
-        display: inline-block;
-        font-size: 0.7rem;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: #fff;
-        background: #111;
-        border-radius: 4px;
-        padding: 3px 8px;
-        margin-bottom: 0.75rem;
-      }
-
-      .premium-card h2 {
-        font-size: 1.35rem;
-        font-weight: 600;
-        margin-bottom: 0.5rem;
-        line-height: 1.3;
-      }
-
-      .premium-card p {
-        color: #5f6067;
-        margin: 0;
-        line-height: 1.65;
-        font-size: 0.98rem;
-      }
-
-      .steps-section {
-        margin-bottom: 2.5rem;
-      }
-
-      .steps-title {
-        font-size: 1.35rem;
-        font-weight: 600;
-        text-align: center;
-        margin-bottom: 1.25rem;
-      }
-
-      .step-card {
-        border: 1px solid #e6e6ea;
-        border-radius: 12px;
-        padding: 1.25rem 1.5rem;
-        display: grid;
-        grid-template-columns: auto 1fr;
-        gap: 1rem;
-        align-items: flex-start;
-        margin-bottom: 0.75rem;
-        transition: border-color 0.15s ease, box-shadow 0.15s ease;
-      }
-
-      .step-card:hover {
-        border-color: #d0d0d6;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-      }
-
-      .step-number {
-        background: #111;
-        color: #fff;
-        border-radius: 999px;
-        width: 32px;
-        height: 32px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 0.85rem;
-        font-weight: 700;
-        flex-shrink: 0;
-        margin-top: 1px;
-      }
-
-      .step-card h3 {
-        font-size: 1.02rem;
-        font-weight: 600;
-        margin: 0 0 0.3rem;
-        line-height: 1.3;
-      }
-
-      .step-card p {
-        color: #5f6067;
-        font-size: 0.95rem;
-        margin: 0;
-        line-height: 1.6;
-      }
-
-      .step-card a {
-        color: #111;
-        font-weight: 600;
-        text-underline-offset: 0.18em;
-      }
-
-      .step-card a:hover {
-        text-underline-offset: 0.22em;
-      }
-
-      .closing-section {
-        text-align: center;
-        border-top: 1px solid #ebebee;
-        padding-top: 2rem;
-      }
-
-      .closing-section p {
-        color: #5f6067;
-        max-width: 480px;
-        margin: 0 auto 0.75rem;
-        line-height: 1.65;
-        font-size: 0.98rem;
-      }
-
-      .closing-section a {
-        display: inline-block;
-        color: #fff;
-        background: #111;
-        font-weight: 600;
-        font-size: 0.92rem;
-        text-decoration: none;
-        padding: 0.6rem 1.5rem;
-        border-radius: 8px;
-        margin-top: 0.5rem;
-        transition: background 0.15s ease;
-      }
-
-      .closing-section a:hover {
-        background: #333;
-      }
-
-      @media (max-width: 640px) {
-        .beta-content {
-          padding: 2rem 16px 3rem;
-        }
-
-        .premium-card {
-          padding: 1.5rem;
-        }
-
-        .step-card {
-          padding: 1rem 1.25rem;
-        }
-      }
-    </style>
-  </head>
-
-  <body
-    class="bg-white text-dark mt-0"
-    data-bs-spy="scroll"
-    data-bs-target="#navScroll"
-  >
-    <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 py-3">
-      <div
-        class="container-fluid d-flex align-items-center justify-content-between"
-      >
-        <a
-          class="navbar-brand"
-          href="/"
-          style="font-family: 'Inter', sans-serif"
-        >
-          <img
-            src="../img/breaktimelogo.png"
-            alt="Breaktime"
-            style="height: 2.3rem"
-          />
-        </a>
-        <div class="navbar-nav d-flex flex-row align-items-center">
-          <a class="nav-link text-dark me-3" href="/" data-nav-hide="3">Home</a>
-          <a class="nav-link text-dark me-3" href="/blog/" data-nav-hide="5">Blog</a>
-          <a class="nav-link text-dark me-3" href="https://breaktime.featurebase.app" data-nav-hide="2">Feature Request</a>
-          <a class="nav-link text-dark me-3" href="https://breaktime.featurebase.app" data-nav-hide="1">Bug Report</a>
-          <a class="nav-link text-dark me-3" href="/contact/" data-nav-hide="4">Contact</a>
-          <a class="nav-link nav-download" href="/">Download</a>
-        </div>
-      </div>
-    </nav>
-    <script src="/js/nav.js"></script>
-
-    <main>
-      <div class="beta-content">
-        <section class="beta-hero">
-          <h1>Join the Breaktime beta</h1>
-          <p class="subtitle">
-            Breaktime is now available on Android for beta testers. Thanks again
-            for signing up to the waitlist and helping test an early release.
-          </p>
-        </section>
-
-        <section class="premium-card">
-          <span class="premium-label">Beta perk</span>
-          <h2>Two months of Premium free</h2>
-          <p>
-            If you help test the Android beta, you will get two months of
-            Breaktime Premium free. No card required. Google Play will show the
-            purchase as a test purchase using a test card, so you will not be
-            charged.
-          </p>
-        </section>
-
-        <section class="steps-section">
-          <h2 class="steps-title">What to do next</h2>
-
-          <div class="step-card">
-            <span class="step-number">1</span>
-            <div>
-              <h3>Use the invited Google account</h3>
-              <p>
-                Make sure Google Play is signed in with the same Google account
-                that received your Breaktime beta invite.
-              </p>
-            </div>
-          </div>
-
-          <div class="step-card">
-            <span class="step-number">2</span>
-            <div>
-              <h3>Join the beta</h3>
-              <p>
-                Open the
-                <a
-                  href="https://play.google.com/apps/testing/com.breaktimeapp.breaktime"
-                  target="_blank"
-                  rel="noopener"
-                  >tester link</a
-                >
-                and select <strong>Become a tester</strong>.
-              </p>
-            </div>
-          </div>
-
-          <div class="step-card">
-            <span class="step-number">3</span>
-            <div>
-              <h3>Install Breaktime</h3>
-              <p>
-                After joining, click <strong>Download</strong> on the beta page,
-                or
-                <a
-                  href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime"
-                  target="_blank"
-                  rel="noopener"
-                  >open Breaktime in Google Play</a
-                >.
-              </p>
-            </div>
-          </div>
-
-          <div class="step-card">
-            <span class="step-number">4</span>
-            <div>
-              <h3>Start your free Premium test</h3>
-              <p>
-                Open Breaktime, go to the Upgrade to Premium screen, and tap
-                <strong>Subscribe</strong>. Because you are a tester, Google
-                Play should show that it is a test purchase and you will not be
-                charged.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <section class="closing-section">
-          <p>
-            This is an early Android release, so bugs are expected. Please reach
-            out if you have feedback, questions, or anything feels confusing.
-          </p>
-          <a href="/contact/">Contact Breaktime</a>
-        </section>
-      </div>
-    </main>
-
-    <footer class="bg-white border-top border-secondary">
-      <div
-        class="container d-flex justify-content-between align-items-center small py-vh-2"
-        style="gap: 2rem"
-      >
-        <div>&copy; 2026 Breaktime</div>
-        <div class="d-flex align-items-center" style="gap: 1rem">
-          <div>
-            <a href="/blog/" class="text-dark text-decoration-none me-3"
-              >Blog</a
-            >
-            <a href="/contact/" class="text-dark text-decoration-none me-3"
-              >Contact</a
-            >
-            <a href="/faq/" class="text-dark text-decoration-none me-3">FAQ</a>
-            <a
-              href="/privacy-policy/"
-              class="text-dark text-decoration-none me-3"
-              >Privacy Policy</a
-            >
-          </div>
-          <a
-            href="https://apps.apple.com/au/app/breaktime-focus-app-blocker/id6746742596"
-            target="_blank"
-          >
-            <img
-              src="../img/downloadlogo.png"
-              alt="Download Breaktime"
-              style="height: 2rem"
-            />
-          </a>
-        </div>
-      </div>
-    </footer>
-
-    <script src="../js/bootstrap.bundle.min.js"></script>
-    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a9d9d9923b940228536bb7b557fdd69"}'></script><!-- End Cloudflare Web Analytics -->
-  </body>
+</head>
+<body class="beta-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast"><a class="brand" href="/"><img src="/img/breaktime-mark.png" width="486" height="486" alt="">Breaktime</a>
+<button class="toggle" aria-controls="menu" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+<nav id="menu" aria-label="Main"><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a></nav>
+<a class="pill download" href="#download">Download <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+</header>
+<main id="main"><div class="wrap section beta"><div><h1>Join the Breaktime beta</h1>
+ <p> Breaktime is out on Android for everyone now, so you can <a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime">download it on Google Play</a> without an invite. If we did invite you to the beta, thanks for helping us test it, and the steps below show you how to join. </p>
+   <div class="perk"><div class="eyebrow">Beta perk</div> <h2>Two months of Premium free</h2>
+ <p> If you help test the Android beta, you will get two months of Breaktime Premium free. You won’t need a card. Google Play will show the purchase as a test purchase using a test card, so you will not be charged. </p>
+   </div></div><div class="prose"><h2>What to do next</h2><h3>Use the invited Google account</h3>
+ <p> Make sure Google Play is signed in with the same Google account that received your Breaktime beta invite. </p><h3>Join the beta</h3>
+ <p> Open the <a href="https://play.google.com/apps/testing/com.breaktimeapp.breaktime">tester link</a> and select <strong>Become a tester</strong>. </p><h3>Install Breaktime</h3>
+ <p> After joining, click <strong>Download</strong> on the beta page, or <a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime">open Breaktime in Google Play</a>. </p><h3>Start your free Premium test</h3>
+ <p> Open Breaktime, go to the Upgrade to Premium screen, and tap <strong>Subscribe</strong>. Because you are a tester, Google Play should show that it is a test purchase and you will not be charged. </p>
+     <p> Beta versions can have bugs. Please get in touch if you have feedback or questions, or if anything feels confusing. </p>
+ <a class="line-link" href="/contact/">Contact Breaktime <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></div></div></main>
+<footer id="download"><div class="wrap">
+<div class="links"><div><a class="brand" href="/"><img src="/img/breaktime-mark.png" width="486" height="486" alt="">Breaktime</a><div class="badges"><a href="https://apps.apple.com/app/id6746742596"><img class="badge" src="/img/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime"><img class="badge" src="/img/google-play-badge.png" width="134" height="40" alt="Get it on Google Play"></a></div></div>
+<div><h2>Breaktime</h2><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/#waitlist">Chrome waitlist</a><a href="/blog/">Blog</a></div>
+<div><h2>Get help</h2><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a href="https://breaktime.featurebase.app">Feature requests <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://breaktime.featurebase.app">Report a bug <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</div>
+<div class="legal"><span>© 2026 Breaktime</span><a href="/privacy-policy/">Privacy policy</a></div></div></footer>
+<dialog aria-labelledby="download-title"><button aria-label="Close" class="close"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+<h2 id="download-title">Get Breaktime</h2><p>Download for free on iPhone or Android.</p><div class="badges"><a href="https://apps.apple.com/app/id6746742596"><img class="qr" width="166" height="166" src="/img/apple.svg" alt=""><img class="badge" src="/img/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime"><img class="qr" width="166" height="166" src="/img/google.svg" alt=""><img class="badge" src="/img/google-play-badge.png" width="134" height="40" alt="Get it on Google Play"></a></div>
+<p class="small">Breaktime offers an optional Premium subscription.</p></dialog>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6a9d9d9923b940228536bb7b557fdd69"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
 </html>

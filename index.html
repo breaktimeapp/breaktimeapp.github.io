@@ -1,471 +1,106 @@
-<!DOCTYPE html>
-<html class="h-100" lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="canonical" href="https://getbreaktime.app/" />
-    <meta
-      name="viewport"
-      content="width=device-width,initial-scale=1,shrink-to-fit=no"
-    />
-    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png" />
-    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png" />
-    <meta name="author" content="Breaktime" />
-    <meta name="HandheldFriendly" content="true" />
-    <meta name="description" content="Breaktime is the stricter app blocker that prevents mindless scrolling by blocking distracting apps and using intentional timed breaks." />
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breaktime - Focus App Blocker for iPhone and Android</title>
+<meta name="description" content="Block distracting apps with Breaktime. Choose how long you want before each break, do a short challenge and let your apps lock again automatically.">
+<link rel="canonical" href="https://getbreaktime.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Breaktime">
+<meta property="og:title" content="Breaktime - Focus App Blocker for iPhone and Android">
+<meta property="og:description" content="Block distracting apps with Breaktime. Choose how long you want before each break, do a short challenge and let your apps lock again automatically.">
+<meta property="og:url" content="https://getbreaktime.app/">
+<meta property="og:image" content="https://getbreaktime.app/img/og-banner.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Breaktime. Pause before you scroll.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Breaktime - Focus App Blocker for iPhone and Android">
+<meta name="twitter:description" content="Block distracting apps with Breaktime. Choose how long you want before each break, do a short challenge and let your apps lock again automatically.">
+<meta name="twitter:image" content="https://getbreaktime.app/img/og-banner.png">
+<link rel="icon" href="/img/favicon.png">
+<link rel="icon" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script defer src="/main.js"></script>
 
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Breaktime" />
-    <meta property="og:title" content="Breaktime - Focus App Blocker" />
-    <meta property="og:description" content="Breaktime is the stricter app blocker that prevents mindless scrolling by blocking distracting apps and using intentional timed breaks." />
-    <meta property="og:url" content="https://getbreaktime.app/" />
-    <meta property="og:image" content="https://getbreaktime.app/img/og-banner.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Breaktime - Focus App Blocker" />
-    <meta name="twitter:description" content="Breaktime is the stricter app blocker that prevents mindless scrolling by blocking distracting apps and using intentional timed breaks." />
-    <meta name="twitter:image" content="https://getbreaktime.app/img/og-banner.png" />
-    <title>Breaktime - Focus App Blocker</title>
-    <link rel="stylesheet" href="css/theme.css" />
-
-    <style>
-      /* Inter font faces */
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 300;
-        font-display: swap;
-        src: local(""), url("fonts/inter-v12-latin-300.woff2") format("woff2"),
-          url("fonts/inter-v12-latin-300.woff") format("woff");
-      }
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 400;
-        font-display: swap;
-        src: local(""), url("fonts/inter-v12-latin-regular.woff2") format("woff2"),
-          url("fonts/inter-v12-latin-regular.woff") format("woff");
-      }
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 500;
-        font-display: swap;
-        src: local(""), url("fonts/inter-v12-latin-500.woff2") format("woff2"),
-          url("fonts/inter-v12-latin-500.woff") format("woff");
-      }
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 700;
-        font-display: swap;
-        src: local(""), url("fonts/inter-v12-latin-700.woff2") format("woff2"),
-          url("fonts/inter-v12-latin-700.woff") format("woff");
-      }
-
-      /* Mobile responsive adjustments */
-      @media (max-width: 768px) {
-        .py-vh-5 {
-          padding-top: 1vh;
-          padding-bottom: 1vh;
-        }
-        .textdiv {
-          padding-top: 0px !important;
-        }
-        .textdiv2 {
-          padding-bottom: 5px !important;
-        }
-        .navbar-brand span {
-          font-size: 1.2rem !important;
-        }
-        .nav-link {
-          font-size: 0.72rem !important;
-          margin-right: 0.4rem !important;
-        }
-        .breaktime-title {
-          font-size: 4.5rem !important;
-        }
-        /* Responsive flexbox section mobile adjustments */
-        @media (max-width: 991px) {
-          .responsive-flex-section {
-            flex-direction: column !important;
-            text-align: center !important;
-            gap: 2rem !important;
-          }
-          .responsive-flex-section img {
-            max-width: 100vw !important;
-            order: 1 !important;
-          }
-          .responsive-flex-section .textdiv {
-            order: 0 !important;
-            padding: 2rem 1rem !important;
-          }
-          .responsive-flex-section .textdiv img {
-            max-width: 30vw !important;
-          }
-          /* Features section mobile adjustments */
-          .features-section {
-            flex-direction: column !important;
-            gap: 2rem !important;
-          }
-          .features-section video {
-            max-width: 90vw !important;
-          }
-          .features-section .flex-grow-1 {
-            text-align: center !important;
-          }
-        }
-      }
-
-      /* Navbar navigation horizontal alignment */
-      .navbar-nav.d-flex.flex-row {
-        flex-direction: row !important;
-      }
-
-      /* Fix navbar vertical alignment */
-      .navbar-brand {
-        display: flex !important;
-        align-items: center !important;
-      }
-
-      .navbar-nav.d-flex.flex-row {
-        align-items: center !important;
-      }
-
-      .nav-link {
-        padding-top: 0.275rem !important;
-        padding-bottom: 0.275rem !important;
-      }
-
-      .store-badge {
-        width: auto;
-      }
-      .store-badge-apple {
-        height: 4.05vw;
-      }
-      .store-badge-google {
-        height: 3.85vw;
-      }
-      .store-badge-google-small {
-        height: 1.93vw;
-        margin-top: 0.75rem;
-      }
-      @media (max-width: 768px) {
-        .store-badge-apple {
-          height: 43px;
-        }
-        .store-badge-google {
-          height: 41px;
-        }
-        .store-badge-google-small {
-          height: 21px;
-        }
-      }
-
-    </style>
-  </head>
-
-  <body
-    class="bg-white text-dark mt-0"
-    data-bs-spy="scroll"
-    data-bs-target="#navScroll"
-  >
-  <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 py-3">
-    <div class="container-fluid d-flex align-items-center justify-content-between">
-      <a class="navbar-brand" href="/" style="font-family: 'Inter', sans-serif">
-        <img src="img/breaktimelogo.png" alt="Breaktime" style="height: 2.3rem">
-      </a>
-        <div class="navbar-nav d-flex flex-row align-items-center">
-          <a class="nav-link text-dark me-3" href="/" data-nav-hide="3">Home</a>
-          <a class="nav-link text-dark me-3" href="/blog/" data-nav-hide="5">Blog</a>
-          <a class="nav-link text-dark me-3" href="https://breaktime.featurebase.app" data-nav-hide="2">Feature Request</a>
-          <a class="nav-link text-dark me-3" href="https://breaktime.featurebase.app" data-nav-hide="1">Bug Report</a>
-          <a class="nav-link text-dark me-3" href="/contact/" data-nav-hide="4">Contact</a>
-          <a class="nav-link nav-download" href="/">Download</a>
-        </div>
-    </div>
-  </nav>
-    <script src="/js/nav.js"></script>
-    <main>
-            <div
-        class="w-100 position-relative bg-white text-dark bg-cover d-flex align-items-center"
-      >
-        <div class="container pl-vw3 pr-vw5 py-vh-5">
-          <div class="d-flex align-items-center justify-content-center flex-column flex-lg-row gap-3 responsive-flex-section">
-            <div class="flex-shrink-0 order-1 order-lg-0 pw" style="position: relative;" data-aos="fade-up">
-              <img
-                id="mockupBottom"
-                src="img/mockups/1.png"
-                alt="Breaktime App Mockup"
-                class="img-fluid"
-                style="max-width: 55vw"
-              />
-              <img
-                id="mockupTop"
-                src="img/mockups/1.png"
-                alt=""
-                aria-hidden="true"
-                class="img-fluid"
-                style="max-width: 55vw; position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.8s ease;"
-              />
-            </div>
-            <div class="flex-grow-1 order-0 order-lg-1 text-center text-lg-start">
-              <div
-                class="bg-light rounded-5 py-5 px-4 textdiv"
-                data-aos="fade-up"
-              >
-                <span class="h3 text-brand fw-lighter">Adding friction and a<br> time limit before every open.</span>
-                <h1 class="fw-bold breaktime-title" style="font-size: 6rem;">Breaktime</h1>
-                <div class="mt-4 d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start gap-3">
-                  <a href="https://apps.apple.com/au/app/breaktime-focus-app-blocker/id6746742596" target="_blank">
-                    <img
-                      src="img/downloadlogo.png"
-                      alt="Download on the App Store"
-                      class="store-badge store-badge-apple"
-                    />
-                  </a>
-                  <a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime" target="_blank">
-                    <img
-                      src="img/google-play-badge.png"
-                      alt="Get it on Google Play"
-                      class="store-badge store-badge-google"
-                    />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-        <div class="container px-vw-5 py-vh-5" id="waitlist" style="margin-top: 6rem;">
-          <div class="row d-flex align-items-center justify-content-center">
-            <div class="col-12 col-lg-6 text-center text-lg-end">
-              <h1 class="display-2 fw-bold">Subscribe to our Chrome Extension waitlist</h1>
-              <p class="lead mt-3">Breaktime is now available on Android</p>
-              <a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime" target="_blank" class="d-inline-block">
-                <img
-                  src="img/google-play-badge.png"
-                  alt="Get it on Google Play"
-                  class="store-badge store-badge-google-small"
-                />
-              </a>
-            </div>
-            <div class="col-12 col-lg-6">
-              <iframe data-tally-src="https://tally.so/embed/3qrRBg?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="579" frameborder="0" marginheight="0" marginwidth="0" title="Subscribe to Newsletter"></iframe>
-              <script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){e.src=e.dataset.tallySrc}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
-            </div>
-          </div>
-        </div>
-
-
-      <div class="bg-light">
-        <div class="container px-vw-5 py-vh-3">
-          <div class="d-flex align-items-center justify-content-center flex-column flex-lg-row features-section" style="gap: 4rem;">
-            <div class="flex-shrink-0 text-center" data-aos="fade-right">
-              <video
-                class="img-fluid mx-auto"
-                style="max-width: 450px"
-                autoplay
-                loop
-                muted
-                playsinline
-                data-aos="fade-up"
-              >
-                <source src="video/breaktimedemo.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-            </div>
-            <div class="flex-grow-1 text-center text-lg-start" data-aos="fade-left">
-              <h3 class="pt-5">Features</h3>
-              <p class="lead mt-3" style="font-size: 1.5rem;">
-                🔒 Block distracting apps 24/7<br />
-                ⏱️ Unlock them with an intentional timed break<br />
-                🔒 Apps automatically restrict after break ends<br />
-                🤔 Customisable cooldown delay before starting break <br />
-                ✈️ Travel Mode: block apps automatically while away from home <br />
-                🚫 Strict Mode: set a timer with no breaks or bypasses allowed <br />
-                🎯 Minimal UI to minimise distractions<br />
-                ⚡ Quick 30-second setup<br />
-              </p>
-              <h3 class="pt-4.8 mt-5">
-                How is Breaktime different to other focus apps?
-              </h3>
-              <p class="lead mt-3" style="font-size: 1.45rem;">
-                Breaktime makes you set a time limit on <b>every</b> open.<br />
-                <br />
-                Before you can start a break there’s a customisable delay for friction, allowing you to pause and reconsider.<br />
-                <br />
-                Some apps have excessive features and distracting user interfaces. Breaktime is purposefully simple to help you stay focused.<br />
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="bg-light position-relative">
-        <div class="container px-vw-5 py-vh-5">
-          <div class="row d-flex align-items-center">
-            <div
-              class="col-12 col-lg-5 bg-light rounded-5 py-5 textdiv2"
-              data-aos="fade-right"
-            >
-              <span class="h5 text-brand fw-lighter"
-                >Advanced Page</span
-              >
-              <h2 class="display-4">
-                Strict mode, travel mode, schedules<br />and more
-              </h2>
-            </div>
-            <div class="col-12 col-lg-7">
-              <img
-                src="img/advancedpage.png"
-                class="img-fluid position-relative"
-                style="max-width: 340px"
-                data-aos="zoom-in-left"
-                alt="iPhone screenshot of Breaktime app"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="bg-light position-relative">
-        <div class="container px-vw-5 py-vh-5">
-          <div class="row d-flex align-items-center">
-            <div class="col-12 col-lg-5 d-flex justify-content-end">
-              <img
-                src="img/iphoneleft.png"
-                class="img-fluid position-relative"
-                style="max-width: 370px"
-                data-aos="zoom-in-right"
-                alt="iPhone screenshot of Breaktime app"
-              />
-            </div>
-            <div
-              class="col-12 col-lg-7 bg-light rounded-5 py-5 textdiv2"
-              data-aos="fade-left"
-            >
-              <span class="h5 text-brand fw-lighter"
-                >Customize focus to your needs</span
-              >
-              <h2 class="display-4">
-                Choose exactly what works for you and helps keep you focused.
-              </h2>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- <div class="bg-white">
-        <div class="container px-vw-5 py-vh-5">
-          <div class="row d-flex align-items-center">
-            <div
-              class="col-12 col-lg-5 text-center text-lg-end"
-              data-aos="zoom-in-right"
-            >
-              <span class="h5 text-secondary fw-lighter">What we charge</span>
-              <h2 class="display-4">
-                You get all our knowledge for one simple price
-              </h2>
-            </div>
-            <div
-              class="col-12 col-lg-7 bg-light rounded-5 py-vh-3 text-center my-5"
-              data-aos="zoom-in-up"
-            >
-              <h2 class="display-huge mb-5">
-                <span class="fs-4 me-2 fw-light">$</span
-                ><span class="border-bottom border-5">499</span
-                ><span class="fs-6 fw-light">/day</span>
-              </h2>
-              <p class="lead text-secondary">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-                enim ad minim veniam, quis nostrud exercitation ullamco laboris
-                nisi ut aliquip ex ea commodo consequat.
-              </p>
-              <a href="#" class="btn btn-xl btn-light"
-                >Sign up
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  fill="currentColor"
-                  class="bi bi-arrow-right"
-                  viewBox="0 0 16 16"
-                >
-                  <path
-                    fill-rule="evenodd"
-                    d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"
-                  />
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div> -->
-    </main>
-    <footer class="bg-white border-top border-secondary">
-      <div class="container d-flex justify-content-between align-items-center small py-vh-2" style="gap: 2rem;">
-        <div>&copy; 2026 Breaktime</div>
-        <div class="d-flex align-items-center" style="gap: 1rem;">
-          <div>
-            <a href="/blog/" class="text-dark text-decoration-none me-3">Blog</a>
-            <a href="/contact/" class="text-dark text-decoration-none me-3">Contact</a>
-            <a href="/faq/" class="text-dark text-decoration-none me-3">FAQ</a>
-            <a href="/privacy-policy/" class="text-dark text-decoration-none me-3">Privacy Policy</a>
-          </div>
-          <a href="https://apps.apple.com/au/app/breaktime-focus-app-blocker/id6746742596" target="_blank">
-            <img src="img/downloadlogo.png" alt="Download Breaktime" style="height: 2rem;">
-          </a>
-        </div>
-      </div>
-    </footer>
-
-    <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/aos.js"></script>
-    <script>
-      AOS.init({
-        duration: 800,
-      });
-    </script>
-    <script>
-      (function () {
-        var imgs = [
-          "img/mockups/1.png", "img/mockups/2.png", "img/mockups/3.png", "img/mockups/4.png", "img/mockups/5.png",
-          "img/mockups/6.png", "img/mockups/7.png", "img/mockups/8.png", "img/mockups/9.png", "img/mockups/10.png"
-        ];
-        // Fisher-Yates: randomize the order once per page load, still cycling through all 10.
-        for (var i = imgs.length - 1; i > 0; i--) {
-          var j = Math.floor(Math.random() * (i + 1));
-          var tmp = imgs[i]; imgs[i] = imgs[j]; imgs[j] = tmp;
-        }
-        // Preload so a crossfade never reveals a partially-loaded image.
-        imgs.forEach(function (src) { var img = new Image(); img.src = src; });
-
-        var bottom = document.getElementById("mockupBottom");
-        var top = document.getElementById("mockupTop");
-        if (!bottom || !top) return;
-
-        var idx = 0;
-        bottom.src = imgs[0];
-        top.src = imgs[0];
-        // Once the incoming image has faded in on top, copy it down to the base layer
-        // and hide the top layer again — no visible change, both show the same image.
-        top.addEventListener("transitionend", function () {
-          bottom.src = top.src;
-          top.style.opacity = "0";
-        });
-
-        setInterval(function () {
-          idx = (idx + 1) % imgs.length;
-          top.src = imgs[idx];
-          top.style.opacity = "1";
-        }, 5000);
-      })();
-    </script>
-    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a9d9d9923b940228536bb7b557fdd69"}'></script><!-- End Cloudflare Web Analytics -->
-  </body>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast"><a class="brand" href="/"><img src="/img/breaktime-mark.png" width="486" height="486" alt="">Breaktime</a>
+<button class="toggle" aria-controls="menu" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+<nav id="menu" aria-label="Main"><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a></nav>
+<a class="pill download" href="#download">Download <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+</header>
+<main id="main">
+<section class="wrap hero">
+<div class="intro">
+<h1>Pause<br>before you<br>scroll.</h1>
+<p>Breaktime blocks the apps you open on autopilot. To get in, you choose a time limit and do a short challenge.</p>
+<div class="badges"><a href="https://apps.apple.com/app/id6746742596"><img class="badge" src="/img/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime"><img class="badge" src="/img/google-play-badge.png" width="134" height="40" alt="Get it on Google Play"></a></div></div>
+<div class="phones" role="img" aria-label="Breaktime on iPhone showing a challenge before a break, blocked apps, the Instagram block screen and usage statistics.">
+<script>
+const sequence = Array.from({length:10}, (_,i) => i+1);
+for(let i=9; i>0; --i) {
+ const j = Math.floor(Math.random()*(i+1));
+ [sequence[i],sequence[j]]=[sequence[j],sequence[i]];
+}
+const firstPhone = new Image(1600,1131);
+firstPhone.alt = '';
+firstPhone.fetchPriority = 'high';
+firstPhone.src = '/img/hero/'+sequence[0]+'.webp';
+document.currentScript.before(firstPhone);
+</script>
+<noscript><img src="/img/hero/1.webp" width="1600" height="1131" alt=""></noscript>
+</div>
+</section>
+<section class="wrap walkthrough section" id="how"><div class="instructions">
+<h2>How does Breaktime work?</h2>
+<div class="steps"><details name="steps" open><summary><span>01</span>Choose what to block</summary><p>Make a list of the apps, categories and websites you open out of habit. When you try to open one, you’ll need to go to Breaktime first.</p><div class="screen"><img loading="lazy" src="/img/restrictions-light.webp" width="720" height="1566" alt="The Restrictions screen with challenges and a Work Focus session"></div></details><details name="steps" ><summary><span>02</span>Decide how long you want</summary><p>If you only want a minute to reply to a message, choose a minute. You set a fresh limit every time you take a break.</p><div class="screen"><img loading="lazy" src="/img/break-length-light.webp" width="720" height="1566" alt="The break duration picker set to one minute"></div></details><details name="steps" ><summary><span>03</span>Do a short challenge</summary><p>Your break starts once you finish the challenge you picked, such as copying out a quote, walking a hundred steps or doing five pushups.</p><div class="screen"><img loading="lazy" src="/img/friction-typeAQuote-light.webp" width="720" height="1566" alt="A quote to type before a five-minute break"></div></details><details name="steps" ><summary><span>04</span>Let the timer do the rest</summary><p>Once you finish the challenge, your apps open for the time you chose. When it runs out, Breaktime locks them again automatically.</p><div class="screen"><img loading="lazy" src="/img/on-break-light.webp" width="720" height="1566" alt="A five-minute break in progress with the option to end it early"></div></details></div><div class="screen resting" aria-hidden="true"><img loading="lazy" src="/img/restrictions-light.webp" width="720" height="1566" alt=""></div></div></section>
+<section class="wrap section challenges" id="challenges">
+<div class="lead"><h2>Every break starts with a challenge.</h2>
+<div><p>Blocked apps are easy to open again if all it takes is one tap. Breaktime gives you something small to do first, so you have a moment to decide if you still want to go in.</p>
+<p>You choose the challenge ahead of time and how hard it should be. If you turn on Progressive Friction, each break you take in a day asks a little more of you than the last one.</p></div></div>
+<div class="tries"><div><img loading="lazy" src="/img/friction-breathingCycle-light.webp" width="720" height="1566" alt="The Breathing Cycle challenge telling you to breathe out"><h3>Breathe slowly</h3><p>The circle tells you when to breathe in and out, and your break starts after three rounds.</p></div><div><img loading="lazy" src="/img/friction-tapToUnlock-light.webp" width="720" height="1566" alt="The Tap to Unlock challenge showing 0 of 30 taps"><h3>Tap the ring</h3><p>It takes 30 taps to fill, which is long enough to notice what you were about to do.</p></div><div><img loading="lazy" src="/img/friction-typeAQuote-light.webp" width="720" height="1566" alt="The Type a Quote challenge with a quote by James Baldwin to copy"><h3>Copy out a quote</h3><p>You get a different quote to type each time, and it has to match before you can go on.</p></div></div>
+<h3 class="all">All 16 challenges on iPhone</h3>
+<div class="groups"><div><h3>Slow down</h3><dl><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="14" y1="2" y2="2" /><line x1="12" x2="15" y1="14" y2="11" /><circle cx="12" cy="14" r="8" /></svg></span><dt>Delay</dt><dd>Wait 10 seconds</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /><path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></svg></span><dt>Breathing Cycle</dt><dd>Breathe in, hold and breathe out</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span><dt>Black Screen</dt><dd>Sit with a blank screen</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" /><circle cx="12" cy="13" r="3" /></svg></span><dt>Reflection</dt><dd>Look at yourself in the camera</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg></span><dt>Eye Contact</dt><dd>Hold eye contact with yourself</dd></div></dl></div><div><h3>Use your hands</h3><dl><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 14a8 8 0 0 1-8 8" /><path d="M18 11v-1a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /><path d="M14 10V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1" /><path d="M10 9.5V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v10" /><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></svg></span><dt>Tap to Unlock</dt><dd>Tap a ring until it fills</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg></span><dt>Rotate Phone</dt><dd>Turn your phone over and over</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 5H3" /><path d="M21 12H8" /><path d="M21 19H8" /><path d="M3 12v7" /></svg></span><dt>Type a Quote</dt><dd>Copy out a short quote</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16" /><path d="M16 13h2" /><path d="M16 9h2" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /><path d="M6 13h2" /><path d="M6 9h2" /></svg></span><dt>Type a Passage</dt><dd>Copy out something longer</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h-1a2 2 0 0 1-2-2 2 2 0 0 1-2 2H6" /><path d="M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7" /><path d="M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1" /><path d="M6 4h1a2 2 0 0 1 2 2 2 2 0 0 1 2-2h1" /><path d="M9 6v12" /></svg></span><dt>Random Words</dt><dd>Type them without a mistake</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg></span><dt>Random Password</dt><dd>Type it exactly as shown</dd></div></dl></div><div><h3>Get up and move</h3><dl><div><span class="icon"><img src="/img/pushups.webp" width="34" height="16" alt=""></span><dt>Pushups</dt><dd>Do five while the camera counts</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0" /><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0" /><path d="M16 17h4" /><path d="M4 13h4" /></svg></span><dt>Steps</dt><dd>Walk a hundred steps</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" /><path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" /></svg></span><dt>Touch Grass</dt><dd>Show the camera real grass</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8.32a7.43 7.43 0 0 1 0 7.36" /><path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58" /><path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8" /><path d="M16.37 2a20.16 20.16 0 0 1 0 20" /></svg></span><dt>NFC Tag</dt><dd>Tap a tag you left in another room</dd></div><div><span class="icon"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 12v4a1 1 0 0 1-1 1h-4" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M17 8V7" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M7 17h.01" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /><rect x="7" y="7" width="5" height="5" rx="1" /></svg></span><dt>QR Code</dt><dd>Scan a code you put somewhere</dd></div></dl></div></div>
+</section>
+<section class="section sessions" id="features"><div class="wrap">
+<div class="eyebrow">Sessions on iPhone</div>
+<h2>You choose when<br> the block kicks in.</h2>
+<div class="modes"><div><h3>On a schedule</h3><p>Block social apps from nine to five on weekdays and games when it’s time for bed.</p><div class="crop"><img loading="lazy" src="/img/edit-schedule-light.webp" width="720" height="1566" alt="A work schedule from 9 am to 5 pm on weekdays"></div></div><div><h3>With a daily limit</h3><p>Give a group of apps 45 minutes between them. Once you use it up, they’re blocked until midnight.</p><div class="crop"><img loading="lazy" src="/img/edit-limit-light.webp" width="720" height="1566" alt="A daily limit of 45 minutes for messaging apps"></div></div><div><h3>With Block Now</h3><p>Turn the dial to block apps straight away for 15 minutes to 24 hours.</p><div class="crop"><img loading="lazy" src="/img/blocknow-light.webp" width="720" height="1566" alt="The Block Now dial set to 45 minutes"></div></div></div>
+<div class="extras"><h3>What if you want a firmer limit?</h3><p>With Premium, you can turn on Strict Mode for a session. There’s no way to take a break or bypass the block until the session ends.</p></div>
+</div></section>
+<section class="wrap section other">
+<div class="stats"><h2>What else can<br> you do?</h2>
+<div class="tilt"><img loading="lazy" src="/img/profile-light.webp" width="720" height="1566" alt="The Profile screen showing screen time, breaks and a daily goal streak"></div></div>
+<div class="rows">
+<div><h3>Keep your notifications</h3><p>On iPhone you can still get a message from a friend while the app that sent it stays blocked.</p>
+<a class="line-link" href="/blog/block-apps-keep-notifications-iphone/">Set up Keep Notifications <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></div>
+<div><h3>See where your time goes</h3><p>Check your screen time, breaks, pickups and notifications. Set a daily goal and see how many days in a row you stick to it.</p></div>
+<div><h3>Keep your activity private</h3><p>Your phone usage and the names of the apps you block stay on your phone. Camera challenges run on your device without recording anything.</p><a class="line-link" href="/privacy-policy/">Read our privacy policy <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></div>
+</div></section>
+<section class="feedback"><div class="wrap wide">
+<h2>What would you<br> like us to add?</h2><div><a href="https://breaktime.featurebase.app">Request a feature <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://breaktime.featurebase.app">Report a bug <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</div></section>
+<section class="wrap section wide wait" id="waitlist"><div>
+<div class="eyebrow">Chrome extension</div><h2>Join the waitlist</h2>
+<p>Leave your details and we’ll let you know when the Chrome extension is ready.</p></div>
+<div class="form"><iframe data-tally-src="https://tally.so/embed/3qrRBg?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="600" height="580" title="Chrome extension waitlist"></iframe>
+    <a class="line-link" href="https://tally.so/r/3qrRBg">Open the form on Tally <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></section></main>
+<footer id="download"><div class="wrap">
+<div class="links"><div><a class="brand" href="/"><img src="/img/breaktime-mark.png" width="486" height="486" alt="">Breaktime</a><div class="badges"><a href="https://apps.apple.com/app/id6746742596"><img class="badge" src="/img/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime"><img class="badge" src="/img/google-play-badge.png" width="134" height="40" alt="Get it on Google Play"></a></div></div>
+<div><h2>Breaktime</h2><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/#waitlist">Chrome waitlist</a><a href="/blog/">Blog</a></div>
+<div><h2>Get help</h2><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a href="https://breaktime.featurebase.app">Feature requests <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://breaktime.featurebase.app">Report a bug <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</div>
+<div class="legal"><span>© 2026 Breaktime</span><a href="/privacy-policy/">Privacy policy</a></div></div></footer>
+<dialog aria-labelledby="download-title"><button aria-label="Close" class="close"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+<h2 id="download-title">Get Breaktime</h2><p>Download for free on iPhone or Android.</p><div class="badges"><a href="https://apps.apple.com/app/id6746742596"><img class="qr" width="166" height="166" src="/img/apple.svg" alt=""><img class="badge" src="/img/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime"><img class="qr" width="166" height="166" src="/img/google.svg" alt=""><img class="badge" src="/img/google-play-badge.png" width="134" height="40" alt="Get it on Google Play"></a></div>
+<p class="small">Breaktime offers an optional Premium subscription.</p></dialog>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6a9d9d9923b940228536bb7b557fdd69"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
 </html>

@@ -1,319 +1,58 @@
-<!DOCTYPE html>
-<html class="h-100" lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="canonical" href="https://getbreaktime.app/faq/" />
-    <meta
-      name="viewport"
-      content="width=device-width,initial-scale=1,shrink-to-fit=no"
-    />
-    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png" />
-    <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png" />
-    <meta name="author" content="Breaktime" />
-    <meta name="HandheldFriendly" content="true" />
-    <meta name="description" content="Fixes for common Breaktime issues: apps not staying blocked, stats not loading or inaccurate, and getting notifications from blocked apps." />
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ - Breaktime</title>
+<meta name="description" content="Fixes for common Breaktime issues: apps not staying blocked, stats not loading or inaccurate, and getting notifications from blocked apps.">
+<link rel="canonical" href="https://getbreaktime.app/faq/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Breaktime">
+<meta property="og:title" content="FAQ - Breaktime">
+<meta property="og:description" content="Fixes for common Breaktime issues: apps not staying blocked, stats not loading or inaccurate, and getting notifications from blocked apps.">
+<meta property="og:url" content="https://getbreaktime.app/faq/">
+<meta property="og:image" content="https://getbreaktime.app/img/og-banner.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Breaktime. Pause before you scroll.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FAQ - Breaktime">
+<meta name="twitter:description" content="Fixes for common Breaktime issues: apps not staying blocked, stats not loading or inaccurate, and getting notifications from blocked apps.">
+<meta name="twitter:image" content="https://getbreaktime.app/img/og-banner.png">
+<link rel="icon" href="/img/favicon.png">
+<link rel="icon" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script defer src="/main.js"></script>
 
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Breaktime" />
-    <meta property="og:title" content="Breaktime FAQ: Fix App Blocking and Screen Time Issues" />
-    <meta property="og:description" content="Fixes for common Breaktime issues: apps not staying blocked, stats not loading or inaccurate, and getting notifications from blocked apps." />
-    <meta property="og:url" content="https://getbreaktime.app/faq/" />
-    <meta property="og:image" content="https://getbreaktime.app/img/og-banner.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <title>FAQ - Breaktime</title>
-    <link rel="stylesheet" href="../css/theme.css" />
-
-    <style>
-      /* Inter font faces */
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 300;
-        font-display: swap;
-        src: local(""), url("../fonts/inter-v12-latin-300.woff2") format("woff2"),
-          url("../fonts/inter-v12-latin-300.woff") format("woff");
-      }
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 400;
-        font-display: swap;
-        src: local(""),
-          url("../fonts/inter-v12-latin-regular.woff2") format("woff2"),
-          url("../fonts/inter-v12-latin-regular.woff") format("woff");
-      }
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 500;
-        font-display: swap;
-        src: local(""), url("../fonts/inter-v12-latin-500.woff2") format("woff2"),
-          url("../fonts/inter-v12-latin-500.woff") format("woff");
-      }
-      @font-face {
-        font-family: "Inter";
-        font-style: normal;
-        font-weight: 700;
-        font-display: swap;
-        src: local(""), url("../fonts/inter-v12-latin-700.woff2") format("woff2"),
-          url("../fonts/inter-v12-latin-700.woff") format("woff");
-      }
-
-      /* Mobile responsive adjustments */
-      @media (max-width: 768px) {
-        .py-vh-5 {
-          padding-top: 1vh;
-          padding-bottom: 1vh;
-        }
-        .navbar-brand span {
-          font-size: 1.2rem !important;
-        }
-        .nav-link {
-          font-size: 0.72rem !important;
-          margin-right: 0.4rem !important;
-        }
-      }
-
-      /* Navbar navigation horizontal alignment */
-      .navbar-nav.d-flex.flex-row {
-        flex-direction: row !important;
-      }
-
-      /* Fix navbar vertical alignment */
-      .navbar-brand {
-        display: flex !important;
-        align-items: center !important;
-      }
-
-      .navbar-nav.d-flex.flex-row {
-        align-items: center !important;
-      }
-
-      .nav-link {
-        padding-top: 0.275rem !important;
-        padding-bottom: 0.275rem !important;
-      }
-    </style>
-  </head>
-
-  <body
-    class="bg-white text-dark mt-0"
-    data-bs-spy="scroll"
-    data-bs-target="#navScroll"
-  >
-    <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 py-3">
-      <div
-        class="container-fluid d-flex align-items-center justify-content-between"
-      >
-        <a
-          class="navbar-brand"
-          href="/"
-          style="font-family: 'Inter', sans-serif"
-        >
-          <img
-            src="../img/breaktimelogo.png"
-            alt="Breaktime"
-            style="height: 2.3rem"
-          />
-        </a>
-        <div class="navbar-nav d-flex flex-row align-items-center">
-          <a class="nav-link text-dark me-3" href="/" data-nav-hide="3">Home</a>
-          <a class="nav-link text-dark me-3" href="/blog/" data-nav-hide="5">Blog</a>
-          <a class="nav-link text-dark me-3" href="https://breaktime.featurebase.app" data-nav-hide="2">Feature Request</a>
-          <a class="nav-link text-dark me-3" href="https://breaktime.featurebase.app" data-nav-hide="1">Bug Report</a>
-          <a class="nav-link text-dark me-3" href="/contact/" data-nav-hide="4">Contact</a>
-          <a class="nav-link nav-download" href="/">Download</a>
-        </div>
-      </div>
-    </nav>
-    <script src="/js/nav.js"></script>
-    <main>
-      <div class="container py-vh-5">
-        <div class="row justify-content-center">
-          <div class="col-lg-8">
-            <h1 class="display-1 fw-bold mb-5 text-center">FAQ</h1>
-
-            <div class="bg-light rounded-5 py-4 px-4 mb-5">
-              <h3 class="fw-bold mb-3">
-                Q1: My apps are supposed to be blocked, but they aren't
-              </h3>
-              <p class="mb-3">
-                Sometimes iOS blocking can get stuck and is a known issue from
-                Apple, which may cause blocking to stop working for certain apps
-                or websites. Another common cause is your phone being close to
-                running out of storage, which can prevent iOS blocking from
-                working correctly.
-              </p>
-              <p class="mb-3">
-                <strong>Follow these steps to fix the issue:</strong>
-              </p>
-
-              <div class="mb-4">
-                <h5 class="fw-bold mb-2">Step 1: Resync Breaktime</h5>
-                <ul class="list-unstyled ms-3">
-                  <li class="mb-1">Open the Breaktime app.</li>
-                  <li class="mb-1">Go to your Profile tab.</li>
-                  <li class="mb-1">
-                    Tap the Settings icon (gear in the top right corner).
-                  </li>
-                  <li class="mb-1">Scroll down and tap Resync.</li>
-                </ul>
-                <p class="text-muted small">
-                  If blocking still isn't working, move on to the next step.
-                </p>
-              </div>
-
-              <div class="mb-4">
-                <h5 class="fw-bold mb-2">Step 2: Close and reopen Breaktime</h5>
-                <p class="ms-3 mb-1">
-                  Force close the Breaktime app and then open it again to
-                  refresh the connection.
-                </p>
-                <p class="text-muted small">
-                  If this doesn't work, continue to Step 3.
-                </p>
-              </div>
-
-              <div class="mb-4">
-                <h5 class="fw-bold mb-2">Step 3: Restart your device</h5>
-                <p class="ms-3 mb-1">
-                  Turn your device off, wait a few seconds, and turn it back on.
-                </p>
-                <p class="text-muted small">
-                  If blocking is still not working, try Step 4.
-                </p>
-              </div>
-
-              <div class="mb-4">
-                <h5 class="fw-bold mb-2">Step 4: Check your phone's storage</h5>
-                <p class="ms-3 mb-1">
-                  If your phone is close to running out of storage, iOS
-                  blocking may stop working correctly. Free up some space and
-                  then try again.
-                </p>
-                <p class="text-muted small">
-                  If blocking is still not working, try Step 5.
-                </p>
-              </div>
-
-              <div class="mb-2">
-                <h5 class="fw-bold mb-2">Step 5: Reinstall Breaktime</h5>
-                <p class="ms-3 mb-1">
-                  Delete the Breaktime app and reinstall it from the App Store.
-                </p>
-              </div>
-            </div>
-
-            <div class="bg-light rounded-5 py-4 px-4 mb-5">
-              <h3 class="fw-bold mb-3">
-                Q2: My stats aren't loading and/or refresh button not working
-              </h3>
-              <p class="mb-3">
-                This is a known iOS issue on Apple's side that can occur with the stats display.
-              </p>
-              <p class="mb-3">
-                <strong>To fix this issue:</strong>
-              </p>
-              <ul class="list-unstyled ms-3">
-                <li class="mb-1">Make sure you do not have other Screen Time apps as this can conflict</li>
-                <li class="mb-1">Swipe up from the bottom of your screen</li>
-                <li class="mb-1">Swipe away the Breaktime app to force quit it</li>
-                <li class="mb-1">Reopen the app</li>
-              </ul>
-            </div>
-
-            <div class="bg-light rounded-5 py-4 px-4 mb-5">
-              <h3 class="fw-bold mb-3">
-                Q3: My stats aren't accurate / data is missing.
-              </h3>
-              <p class="mb-3">
-                Breaktime uses Apple's built-in Screen Time technology to retrieve and display data. However it may not always be reliable. Apple may limit available data Breaktime can display depending on your iOS version and typically only shows data after you installed Breaktime.
-              </p>
-              <p class="mb-3">
-                <strong>First check if Apple's in-built Screen Time data is also inaccurate:</strong>
-              </p>
-              <ul class="list-unstyled ms-3">
-                <li class="mb-1">Open the Settings app and navigate to "Screen Time".</li>
-                <li class="mb-1">Compare the data displayed there with the stats shown in Breaktime. If it does not match please report this to us.</li>
-                <li class="mb-1">If it does match and looks inaccurate this is an issue on Apple's side. Please see below for some tips to prevent / resolve this.</li>
-              </ul>
-              <p class="mb-3">
-                <strong>Some information and tips:</strong>
-              </p>
-              <ul class="list-unstyled ms-3">
-                <li class="mb-1">Restarting your phone often fixes an issue with screen time reporting 24 hour usage.</li>
-                <li class="mb-1">In some cases using your phone with picture-in-picture mode can cause both apps to be counted towards phone usage.</li>
-                <li class="mb-1">Sometimes apps with background activity can contribute to Screen Time.</li>
-                <li class="mb-1">Make sure you do not have other Screen Time apps as this can cause issues.</li>
-              </ul>
-            </div>
-
-            <div class="bg-light rounded-5 py-4 px-4 mb-5">
-              <h3 class="fw-bold mb-3">
-                Q4: How can I still get notifications from apps that are blocked?
-              </h3>
-              <p class="mb-3">
-                Unfortunately, iOS does not allow notifications from apps that are blocked. This is a limitation of the iOS operating system, and there is no way to bypass it directly.
-              </p>
-              <p class="mb-3">
-                However, if the notifications you want are for messages on social media apps, we recommend using an app called <strong><a href="https://www.beeper.com" target="_blank" class="text-decoration-none">Beeper</a></strong>. Beeper allows you to extract direct messages (DMs) from apps like Instagram and send messages in a separate app.
-              </p>
-              <p class="mb-3">
-                This means you can block Instagram in your Breaktime block list while still receiving Instagram chat notifications and DM people through Beeper. It’s a great way to stay focused while ensuring you don’t miss important messages.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </main>
-    <footer class="bg-white border-top border-secondary">
-      <div
-        class="container d-flex justify-content-between align-items-center small py-vh-2"
-        style="gap: 2rem"
-      >
-        <div>&copy; 2026 Breaktime</div>
-        <div class="d-flex align-items-center" style="gap: 1rem">
-          <div>
-            <a href="/blog/" class="text-dark text-decoration-none me-3"
-              >Blog</a
-            >
-            <a href="/contact/" class="text-dark text-decoration-none me-3"
-              >Contact</a
-            >
-            <a href="/faq/" class="text-dark text-decoration-none me-3"
-              >FAQ</a
-            >
-            <a
-              href="/privacy-policy/"
-              class="text-dark text-decoration-none me-3"
-              >Privacy Policy</a
-            >
-          </div>
-          <a
-            href="https://apps.apple.com/au/app/breaktime-focus-app-blocker/id6746742596"
-            target="_blank"
-          >
-            <img
-              src="../img/downloadlogo.png"
-              alt="Download Breaktime"
-              style="height: 2rem"
-            />
-          </a>
-        </div>
-      </div>
-    </footer>
-
-    <script src="../js/bootstrap.bundle.min.js"></script>
-    <script src="../js/aos.js"></script>
-    <script>
-      AOS.init({
-        duration: 800,
-      });
-    </script>
-    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6a9d9d9923b940228536bb7b557fdd69"}'></script><!-- End Cloudflare Web Analytics -->
-  </body>
+</head>
+<body class="faq">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast"><a class="brand" href="/"><img src="/img/breaktime-mark.png" width="486" height="486" alt="">Breaktime</a>
+<button class="toggle" aria-controls="menu" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+<nav id="menu" aria-label="Main"><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/blog/">Blog</a><a aria-current="page" href="/faq/">FAQ</a></nav>
+<a class="pill download" href="#download">Download <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
+</header>
+<main id="main"><div class="wrap section wide help"><div><h1>FAQ</h1><p>Need more help?</p><a class="line-link" href="/contact/">Contact us <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a></div><div><details><summary>Why aren’t my apps staying blocked?</summary><div class="prose"><p>Apple’s blocking system can get stuck on iOS, which can stop it blocking some apps or websites. Low storage can also cause this problem. Try these fixes in order until blocking works again.</p>
+<ol><li><strong>Resync Breaktime.</strong> Open Breaktime and go to Profile. Tap the Settings gear in the top right corner, scroll down and tap Resync.</li>
+<li><strong>Reopen Breaktime.</strong> Force close the app and open it again to refresh the connection.</li>
+<li><strong>Restart your device.</strong> Turn it off, wait a few seconds and turn it back on.</li>
+<li><strong>Check your storage.</strong> If your phone is nearly full, free up some space and try again.</li>
+<li><strong>Reinstall Breaktime.</strong> Delete the app and reinstall it from the App Store.</li></ol></div></details><details><summary>Why won’t my stats load or refresh?</summary><div class="prose"><p>A known iOS issue can prevent stats from displaying. Other Screen Time apps can also interfere, so make sure you don’t have any others installed.</p><p>Swipe up from the bottom of your screen, swipe Breaktime away to force quit it, then reopen the app.</p></div></details><details><summary>Why are my stats wrong or missing?</summary><div class="prose"><p>Breaktime gets its data from Apple’s Screen Time. Depending on your iOS version, Apple may limit what Breaktime can display. Usually only data from after you installed Breaktime is available.</p>
+<p>Open Settings, go to Screen Time and compare the numbers with Breaktime. If they’re different, please <a href="https://breaktime.featurebase.app">report the problem</a>. If they match but look wrong, the issue is on Apple’s side.</p>
+<ul><li>Restarting your phone often fixes reports of 24 hours of use.</li><li>Picture in Picture can count the time for both apps.</li><li>Apps running in the background can contribute to Screen Time.</li><li>Check that you don’t have other Screen Time apps installed, as they can interfere.</li></ul></div></details><details><summary>Can I get notifications from blocked apps?</summary><div class="prose"><p>Yes. On iPhone, turn on Keep Notifications in Breaktime and set up an Apple Shortcuts automation. The app stays blocked while its notifications come through.</p><p><a href="/blog/block-apps-keep-notifications-iphone/">Follow the setup guide for your version of iOS</a>.</p></div></details></div></div></main>
+<footer id="download"><div class="wrap">
+<div class="links"><div><a class="brand" href="/"><img src="/img/breaktime-mark.png" width="486" height="486" alt="">Breaktime</a><div class="badges"><a href="https://apps.apple.com/app/id6746742596"><img class="badge" src="/img/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime"><img class="badge" src="/img/google-play-badge.png" width="134" height="40" alt="Get it on Google Play"></a></div></div>
+<div><h2>Breaktime</h2><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/#waitlist">Chrome waitlist</a><a href="/blog/">Blog</a></div>
+<div><h2>Get help</h2><a href="/faq/">FAQ</a><a href="/contact/">Contact</a><a href="https://breaktime.featurebase.app">Feature requests <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://breaktime.featurebase.app">Report a bug <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</div>
+<div class="legal"><span>© 2026 Breaktime</span><a href="/privacy-policy/">Privacy policy</a></div></div></footer>
+<dialog aria-labelledby="download-title"><button aria-label="Close" class="close"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+<h2 id="download-title">Get Breaktime</h2><p>Download for free on iPhone or Android.</p><div class="badges"><a href="https://apps.apple.com/app/id6746742596"><img class="qr" width="166" height="166" src="/img/apple.svg" alt=""><img class="badge" src="/img/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a><a href="https://play.google.com/store/apps/details?id=com.breaktimeapp.breaktime"><img class="qr" width="166" height="166" src="/img/google.svg" alt=""><img class="badge" src="/img/google-play-badge.png" width="134" height="40" alt="Get it on Google Play"></a></div>
+<p class="small">Breaktime offers an optional Premium subscription.</p></dialog>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6a9d9d9923b940228536bb7b557fdd69"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
 </html>
