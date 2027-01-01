@@ -37,7 +37,7 @@
 <a class="pill download" href="#download">Download <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
 </header>
 <main id="main"><article class="wrap section"><div class="article-head"><h1>Privacy Policy</h1>
- <p>Last updated: October 18, 2026</p></div>
+ <p>Last updated: January 1, 2027</p></div>
 <div class="columns"><aside><nav aria-label="On this page"><h2>On this page</h2><a href="#section-0">Interpretation and Definitions</a><a href="#section-1">What Data We Collect</a><a href="#section-2">How We Use Your Data</a><a href="#section-3">Sharing and Disclosure</a><a href="#section-4">Data Retention</a><a href="#section-5">Transfer of Data</a><a href="#section-6">Your Privacy Rights</a><a href="#section-7">Children's Privacy</a><a href="#section-8">Links to Third Parties</a><a href="#section-9">Changes to This Privacy Policy</a><a href="#section-10">Contact Us</a></nav></aside>
 <div class="prose">
  <p>This Privacy Policy describes how Breaktime ("we", "our", or "us") handles your information when you use our mobile application ("Service").</p>
@@ -53,17 +53,23 @@
  <h2 id="section-1">What Data We Collect</h2>
  <p>We do not collect your name, email, personal contact details, blocked apps, blocked websites, or phone usage history through the app.</p>
  <p>Breaktime stores your restricted apps, websites, schedules, break history, and Screen Time-related settings on your device or in your private Apple app group storage so the app can function.</p>
- <p>We may collect limited Usage Data and diagnostic information automatically or through Apple, Google Firebase Analytics, and Google Firebase Crashlytics, such as:</p>
+ <p>We may collect limited Usage Data and diagnostic information automatically or through Apple, Google Firebase Analytics, Google Firebase Crashlytics, and RevenueCat, such as:</p>
  <ul> <li>Crash logs, stack traces, and diagnostic information</li>
  <li>Device type, operating system, app version, and performance-related information</li>
  <li>Approximate region, language, and session information</li>
  <li>Limited product interaction events, such as whether a break or strict mode session was started, whether certain settings were changed, and counts or durations related to those actions</li>
  <li>App installation or instance identifiers used by Firebase to provide analytics and crash reporting</li>
+ <li>Purchase and subscription information, such as which plan you have and when it renews or ends, kept under a random ID instead of your name. We never see your card details.</li>
+ <li>How you found Breaktime, from your answer during setup or from Apple if you came from an App Store ad, and anything you type when you answer that question or report a problem with pushup counting.</li>
+ <li>Pushup measurements if you use the Pushups friction mode, such as how many you did, how long each one took and how far you were from your phone, so we can count them more accurately.</li>
  <li>Email only if explicitly shared by you through Apple, for example during app download if opted in</li>
  </ul>
- <p>We do not collect the names of apps or websites you block, location coordinates, free-form text, or detailed phone usage history for analytics.</p>
+ <p>We do not collect the names of apps or websites you block, your location coordinates, or detailed phone usage history.</p>
  <h3>Camera and Facial Data</h3>
- <p>The "Hold Eye Contact" friction mode uses your device's front-facing camera to detect whether you are looking at the screen. All camera and facial data is processed entirely on your device in real time. No images, video, facial geometry, gaze data, or biometric information is ever collected, stored, transmitted, or shared by Breaktime. The camera is only active while the Eye Contact friction mode is in use and stops immediately when the mode ends.</p>
+ <p>Some friction modes, such as Eye Contact, Reflection, Pushups, Touch Grass and QR Code, use your device's camera to check that you've done the challenge. All camera and facial data is processed entirely on your device in real time. No images, video, facial geometry, gaze data, or biometric information is ever collected, stored, transmitted, or shared by Breaktime. The only thing sent to us is the pushup measurements listed above. The camera is only active while one of these modes is in use and stops immediately when the mode ends.</p>
+ <h3>Reporting a Bug</h3>
+ <p>When you press Report a Bug in version 2.0 or later of the iPhone app, it sends us a log of what Breaktime's blocking did and when, along with your iPhone model, iOS version, app version and language. The log shows things like when a session started, when a break ended or when a time limit was reached, and whether you were home or away if you use Travel Mode. It never includes the names of your apps, websites or sessions, where you are, or how many minutes you used an app.</p>
+ <p>The log is stored privately on Google Cloud and deleted after 90 days. It carries a code that connects it to the report you write on Featurebase, the service that runs our feedback page, so we can match it to what you write there and to any name or email you give them.</p>
  <h3>Our Website</h3>
  <p>Our website, getbreaktime.app, uses Cloudflare Web Analytics to count page views and see which pages people visit. It does not use cookies and does not track individual visitors.</p>
  <h2 id="section-2">How We Use Your Data</h2>
@@ -71,10 +77,12 @@
  <ul> <li>To monitor app performance and crashes</li>
  <li>To improve functionality and fix bugs</li>
  <li>To understand general feature usage and improve the app</li>
+ <li>To look into the bugs you report</li>
+ <li>To give you Premium and keep your subscription working</li>
  </ul>
  <p>We do not sell your data. We do not use your data for third-party advertising, and we do not send marketing emails, newsletters, or push notifications involving personal information.</p>
  <h2 id="section-3">Sharing and Disclosure</h2>
- <p>We do not sell user data. Limited Usage Data and diagnostic data may be processed by Apple, Google Firebase Analytics, Google Firebase Crashlytics, or other service providers used for app diagnostics and analytics, in accordance with their privacy policies.</p>
+ <p>We do not sell user data. Limited Usage Data and diagnostic data may be processed by Apple, Google (Firebase Analytics, Firebase Crashlytics and Google Cloud), RevenueCat for subscriptions, Featurebase for feedback and bug reports, or other service providers used for app diagnostics and analytics, in accordance with their privacy policies.</p>
  <p>We may disclose limited diagnostic data:</p>
  <ul> <li>To comply with legal obligations</li>
  <li>To protect rights and safety</li>
@@ -87,10 +95,10 @@
  </ul>
  <p>Firebase Crashlytics and Firebase Analytics may retain data according to Google's Firebase data retention and privacy practices.</p>
  <h2 id="section-5">Transfer of Data</h2>
- <p>Your data may be processed or stored in locations outside your country, including Apple or Google servers. Any such transfers comply with applicable data protection laws.</p>
+ <p>Your data may be processed or stored in locations outside your country, including servers run by Apple, Google, RevenueCat or Featurebase. Any such transfers comply with applicable data protection laws.</p>
  <h2 id="section-6">Your Privacy Rights</h2>
  <p>Since we do not maintain user accounts or collect names or emails directly through the app, there are limited rights to access or modify data held by us.</p>
- <p>If Apple has shared your information (e.g., email) with us and you would like it deleted, or if you have questions about analytics or diagnostics data, you can contact us using the information below.</p>
+ <p>If you would like us to delete a bug report and its log, or information Apple has shared with us (e.g., your email), or if you have questions about analytics or diagnostics data, you can contact us using the information below.</p>
  <h2 id="section-7">Children's Privacy</h2>
  <p>Our app is not intended for children under 13. We do not knowingly collect personal information from children.</p>
  <p>If you are a parent or guardian and believe your child has provided us with personal data, please contact us so we can delete it.</p>
